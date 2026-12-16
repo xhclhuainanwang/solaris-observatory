@@ -1,0 +1,4283 @@
+{
+  "release": "SOLARIS 2.0.4",
+  "dataDate": "2026-12-13",
+  "units": "ECLIPJ2000 geometric state in km and km/s, JD TDB. Catalog radius km, mass kg, density g/cm3, periods d. SBDB a in au. Mission samples heliocentric.",
+  "scope": "1850 to 2149 UTC. DE440s centres for Sun Mercury Venus Earth Moon. Jupiter and Saturn centres plus 13 moons use geometric Horizons offsets from 2026-11-01 to 2027-03-01 00:00 TDB. Otherwise use DE440s system barycentres for Mars through Neptune and Pluto. Other satellites use mean elements. Discontinuities possible at cache edges. SBDB two-body estimates except Pluto positions. Visual belts and Oort cloud illustrative. Internal layers schematic.",
+  "links": [
+    "https://naif.jpl.nasa.gov/naif/credit.html",
+    "https://doi.org/10.3847/1538-3881/abd414",
+    "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+    "https://ssd.jpl.nasa.gov/sats/elem/",
+    "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "https://ssd-api.jpl.nasa.gov/doc/sbdb.html",
+    "https://ssd.jpl.nasa.gov/horizons/manual.html",
+    "https://ssd-api.jpl.nasa.gov/doc/index.php",
+    "https://github.com/ofrohn/d3-celestial/blob/master/data/stars.6.json",
+    "https://ntrs.nasa.gov/citations/20230014603",
+    "https://angeo.copernicus.org/articles/40/641/2022/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999714/"
+  ],
+  "satellites": {
+    "start": 2461345.5,
+    "end": 2461465.5,
+    "frame": "Ecliptic of J2000.0, geometric, TDB, km, km/s, Jupiter or Saturn system barycentre",
+    "source": "NASA/JPL Horizons",
+    "terms": "https://ssd-api.jpl.nasa.gov/doc/index.php",
+    "data": {
+      "jupiter": {
+        "id": 599,
+        "host": "jupiter",
+        "source": "jup365_merged",
+        "stepMinutes": 60,
+        "count": 2881,
+        "offset": 0,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=599&EPHEM_TYPE=VECTORS&CENTER=500%405&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2760+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "e3be30c8fc713745e5ce68d10279ce46ab6b74e9bab79b262beb28007f1c0f67",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "io": {
+        "id": 501,
+        "host": "jupiter",
+        "source": "jup365_merged",
+        "stepMinutes": 30,
+        "count": 5761,
+        "offset": 17286,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=501&EPHEM_TYPE=VECTORS&CENTER=500%405&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2730+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "718502274ef1be9bbb67371e1c0d664fc3b32405153a413882985439055068cc",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "europa": {
+        "id": 502,
+        "host": "jupiter",
+        "source": "jup365_merged",
+        "stepMinutes": 60,
+        "count": 2881,
+        "offset": 51852,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=502&EPHEM_TYPE=VECTORS&CENTER=500%405&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2760+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "7569ef17aad2d6c9683c29bd661cb6ead3d90d0ddc3ccb6a45b3b13c5cb2ba39",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "ganymede": {
+        "id": 503,
+        "host": "jupiter",
+        "source": "jup365_merged",
+        "stepMinutes": 90,
+        "count": 1921,
+        "offset": 69138,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=503&EPHEM_TYPE=VECTORS&CENTER=500%405&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2790+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "5de47514fc33e47d26ef2b6d55820c6414bded9cebe2b10fb9e75188f06120e7",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "callisto": {
+        "id": 504,
+        "host": "jupiter",
+        "source": "jup365_merged",
+        "stepMinutes": 120,
+        "count": 1441,
+        "offset": 80664,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=504&EPHEM_TYPE=VECTORS&CENTER=500%405&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%27120+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "ce9487c0493c0a9630c2eb2b652054961ca7a75b285ae2dda91871e812a35d40",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "amalthea": {
+        "id": 505,
+        "host": "jupiter",
+        "source": "jup365_merged",
+        "stepMinutes": 15,
+        "count": 11521,
+        "offset": 89310,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=505&EPHEM_TYPE=VECTORS&CENTER=500%405&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2715+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "7ee4a83cc2b5a260d85dd3cd4fc31d448ca1f6e70e8cbbe805a1dde302028a94",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "saturn": {
+        "id": 699,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 60,
+        "count": 2881,
+        "offset": 158436,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=699&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2760+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "a80cd01aba152c8687cd027f2ef0c9b02ad4d9e3b6755c0f15ecdbbb326b3e54",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "titan": {
+        "id": 606,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 120,
+        "count": 1441,
+        "offset": 175722,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=606&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%27120+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "bc996392a39899ba14f534da2e9854f389b17449b8450a23bd9c72dfe674ab9e",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "enceladus": {
+        "id": 602,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 30,
+        "count": 5761,
+        "offset": 184368,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=602&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2730+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "b14f2e268999420593d517bc52c129054ebd42dee2ad470ade03cd002337108a",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "mimas": {
+        "id": 601,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 20,
+        "count": 8641,
+        "offset": 218934,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=601&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2720+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "c6926ed4689dcc2c227b7d26e83dc4eee1abedbd993d5eacc15ceff30121ac2d",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "tethys": {
+        "id": 603,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 40,
+        "count": 4321,
+        "offset": 270780,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=603&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2740+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "8717d6e16f669322097e0775f2209d215ba8436dec70f51b66615c61571f4388",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "dione": {
+        "id": 604,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 60,
+        "count": 2881,
+        "offset": 296706,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=604&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2760+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "e9e0fd0ac8b348702ef6c2d8cfd7838137238f96695021daa3f9d5900260af05",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "rhea": {
+        "id": 605,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 90,
+        "count": 1921,
+        "offset": 313992,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=605&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%2790+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "bd3a44209c90c93d1fa327413e1f4929fd77bd39cf2a192cc1d9c27a508795dc",
+        "api": {
+          "source": "NASA/JPL Horizons API",
+          "version": "1.2"
+        }
+      },
+      "hyperion": {
+        "id": 607,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 120,
+        "count": 1441,
+        "offset": 325518,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=607&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%27120+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "564aa8c89745b18ad566e59a521c4ff1f2a19c8f1838f39d035dd3f352a27fed",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      },
+      "iapetus": {
+        "id": 608,
+        "host": "saturn",
+        "source": "sat441l",
+        "stepMinutes": 120,
+        "count": 1441,
+        "offset": 334164,
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=608&EPHEM_TYPE=VECTORS&CENTER=500%406&START_TIME=%272026-11-01%27&STOP_TIME=%272027-03-01%27&STEP_SIZE=%27120+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=NO",
+        "responseSHA256": "3df20129a46294e36f9f878340967deb7a8fc2bfeba99584a82176ae8f841d34",
+        "api": {
+          "version": "1.2",
+          "source": "NASA/JPL Horizons API"
+        }
+      }
+    },
+    "bytes": 2742480,
+    "sha256": "e8e1f90c33b8e287aba398bfd7e13260aad338da580e3ccf2e9e1537add8cc39"
+  },
+  "relief": {
+    "moon": {
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/ldem_16_uint.tif",
+      "sourceSHA256": "45a2b32d56e81ed30db07fead8abc842b249b6511219d9ca2c53f81bc2dc5d62",
+      "credit": "NASA SVS 4720 / Ernie Wright, LRO LOLA 2019",
+      "datum": "1737.4 km sphere",
+      "metresPerUnit": 0.5,
+      "resolution": [
+        5760,
+        2880
+      ],
+      "stepDeg": 0.0625,
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "conditions": "Credit source. No endorsement. Original DEM includes interpolated values.",
+      "format": "gzip, little endian int16 horizontal differences modulo 65536, 724 x 724, 2-cell halo. North up, east right from -180 deg. First value on each row absolute.",
+      "tiles": {
+        "moon-0.bin": {
+          "bytes": 735207,
+          "sha256": "f05cc330be036f5d468739a5f39856100d473f6c47dae7617412f2d16600f449"
+        },
+        "moon-1.bin": {
+          "bytes": 733436,
+          "sha256": "538de97d27f7c8eb62b30e3b54f98deba02a28434d0259ce27ceab930555f2da"
+        },
+        "moon-2.bin": {
+          "bytes": 693720,
+          "sha256": "c9a98faedea330526024903fe9aa0c0485cb9f6135fb5c14f0474c2608f1262f"
+        },
+        "moon-3.bin": {
+          "bytes": 660231,
+          "sha256": "c16b689b35ba938b977a63096ee7510d82b1d20460dc95f074ede7cc7e330c44"
+        },
+        "moon-4.bin": {
+          "bytes": 666621,
+          "sha256": "d93553135bf54432eb800901b89d7868c513f980254a964826feb3006772577f"
+        },
+        "moon-5.bin": {
+          "bytes": 723068,
+          "sha256": "82978eec5d95226f7c40d5b5b6aa91bc184d5bd6f642705b04add8e1679bbe1a"
+        },
+        "moon-6.bin": {
+          "bytes": 738619,
+          "sha256": "dc097c7d729c3f79724d8c19c653a6cc08dc985a9194b08a1b273c700c144fee"
+        },
+        "moon-7.bin": {
+          "bytes": 739391,
+          "sha256": "53e3e461aaa98ebe1fea5485f4c25fb5fba31e07e557d9a57d71ffb3138b25ea"
+        },
+        "moon-8.bin": {
+          "bytes": 826319,
+          "sha256": "3433d0dc1f4f1c0418dec357a191a1935d30dcd00e6795b2f4c54c5dbc1d550b"
+        },
+        "moon-9.bin": {
+          "bytes": 823033,
+          "sha256": "3b941d6a549c0488cf8069372cb670bf0e77c084018f5fbd1e70db283587fa25"
+        },
+        "moon-10.bin": {
+          "bytes": 675705,
+          "sha256": "55f2ef0a24aa67f6b06e367407ddd741e6df86636249e99d7a9f5293e823713c"
+        },
+        "moon-11.bin": {
+          "bytes": 626077,
+          "sha256": "5e3c1e84d34f4aca817e8d511c6c93f260689717e9fc9d5e123625ee37bdaefb"
+        },
+        "moon-12.bin": {
+          "bytes": 704692,
+          "sha256": "e7a0455f7edc0e2be410904d0dbcef65c0f6ec00ef7a54fdf639efee19e3eb77"
+        },
+        "moon-13.bin": {
+          "bytes": 781593,
+          "sha256": "3a2ebe7c02f2bc35db17a7fcc5a4bf809357f42108a024115a6a12a20a08e136"
+        },
+        "moon-14.bin": {
+          "bytes": 815942,
+          "sha256": "eb256ed6f77525459ef5fbaa286a80d71e1071f55fe0e04f0603209f38598361"
+        },
+        "moon-15.bin": {
+          "bytes": 824799,
+          "sha256": "d6be67b82a4b5017947fb2ca4a2920f4dc063bc4a3875a3eab933586c4eeeaf1"
+        },
+        "moon-16.bin": {
+          "bytes": 819968,
+          "sha256": "c07dfd47104ebd845f67823a878ede8a6dd4d749bcb259e234794cf29f4c0738"
+        },
+        "moon-17.bin": {
+          "bytes": 818766,
+          "sha256": "c1ec2d05a99b257390ffdaa81f5b9c6330208a5b9f6c12ebb455985044284390"
+        },
+        "moon-18.bin": {
+          "bytes": 788270,
+          "sha256": "1959bfa65e0c2e641f004b82044b16264cd079a1bbd18f169692de0eb4b93f54"
+        },
+        "moon-19.bin": {
+          "bytes": 719367,
+          "sha256": "9a59f739c53361c2b6af7ed2f261c4cded0e73218ca22605082fe5409a265e33"
+        },
+        "moon-20.bin": {
+          "bytes": 798512,
+          "sha256": "606a3c52d02c7fd591ada06e792dc54231e01eb76485e47c466e629dc50c1d61"
+        },
+        "moon-21.bin": {
+          "bytes": 792160,
+          "sha256": "6ada4c4cf7e750fc3d290788d20bd953d58abc0968577f40feeddee7c24fcd09"
+        },
+        "moon-22.bin": {
+          "bytes": 816823,
+          "sha256": "2e5a2222b10e24922642a90fd153d7eccf6d94283d148ec14b50889a97a92e5c"
+        },
+        "moon-23.bin": {
+          "bytes": 821556,
+          "sha256": "52695df5ea34cbd1eddadd6dc7e61b621be58ff6f8615ba430d3232224ff04a3"
+        },
+        "moon-24.bin": {
+          "bytes": 713462,
+          "sha256": "2dff3529f61c54e2fd641b29dcc6af9eb46435ed5276366f9ddce5d4fa365214"
+        },
+        "moon-25.bin": {
+          "bytes": 728756,
+          "sha256": "740af43adbc4b2c1c9b0883f5378c84da9443f7e5daacc70581c60c1b08e4382"
+        },
+        "moon-26.bin": {
+          "bytes": 719173,
+          "sha256": "a0b40d8423fae0917d2b45d351853fa776b6f2b13ffcc19aaaf71dce2cb08881"
+        },
+        "moon-27.bin": {
+          "bytes": 716702,
+          "sha256": "b558b414479251b0aeaa168150b0b6e91f4cf87443977966381bae6a974a80cd"
+        },
+        "moon-28.bin": {
+          "bytes": 722138,
+          "sha256": "3913c46bba6f6658ae14afcb71ff4d89e81d1306fc4ad275201e5bd24ada0311"
+        },
+        "moon-29.bin": {
+          "bytes": 721599,
+          "sha256": "2ae2c06b7f135b2fbcb5f1b1ee6da8fd57d58a62cb826778d10f3acd14260464"
+        },
+        "moon-30.bin": {
+          "bytes": 711702,
+          "sha256": "9322c7f95737a195078f453bcea5f3b63545e3360c4ccc01e350793a065fc446"
+        },
+        "moon-31.bin": {
+          "bytes": 709157,
+          "sha256": "0ae2b9381bc06a297f35377b89dcb7ec00791a4198403b5c1be2710ca4e163d9"
+        }
+      },
+      "samples": {
+        "0.675,23.47": -1.921033999999999,
+        "-43.3,-11.36": -1.8052779999998865
+      }
+    },
+    "mars": {
+      "url": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.img",
+      "sourceSHA256": "d18d9b9ab8c5516d02e157dd2cde0f1d0d160c21940e953ba22391269a545e7b",
+      "credit": "NASA PDS / MGS MOLA Team, MEGT90N000EB 2.0, 2003-04-03",
+      "datum": "GMM3 areoid",
+      "metresPerUnit": 1,
+      "resolution": [
+        5760,
+        2880
+      ],
+      "stepDeg": 0.0625,
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "conditions": "Credit source. No endorsement. Original DEM includes interpolated values.",
+      "format": "gzip, little endian int16 horizontal differences modulo 65536, 724 x 724, 2-cell halo. North up, east right from -180 deg. First value on each row absolute.",
+      "tiles": {
+        "mars-0.bin": {
+          "bytes": 477297,
+          "sha256": "0552af57c406d9d827cf3b20611614caf96bcfcfb495d01cf10845e12ce82b34"
+        },
+        "mars-1.bin": {
+          "bytes": 478084,
+          "sha256": "22a7b71c952d16c2204389a8366d9228d24f58e0885c5032d586706bcc8f6cde"
+        },
+        "mars-2.bin": {
+          "bytes": 475822,
+          "sha256": "04ae6e0bc54f582e521cece2d805f38363bcf86fb0780250bcc613b9a6c3cee6"
+        },
+        "mars-3.bin": {
+          "bytes": 476461,
+          "sha256": "8f6c1c2e8db1a2cb5322bc0a767dac9af9afc9b7f6b756b28a1d5ec5d9ae8e24"
+        },
+        "mars-4.bin": {
+          "bytes": 482503,
+          "sha256": "549bbd990fe060e04497a052d06c4450d0a2b7b0ea57be2e9490801c23b5b62b"
+        },
+        "mars-5.bin": {
+          "bytes": 469376,
+          "sha256": "d6626affeaa4b830ae263ff243cc8a247b03af6d656d4e1fd51216d13aa2bb19"
+        },
+        "mars-6.bin": {
+          "bytes": 452846,
+          "sha256": "df14620c061fbe564796a833debc381bdea5942a94753afdd47b08c1fde61e55"
+        },
+        "mars-7.bin": {
+          "bytes": 474990,
+          "sha256": "a9576cccfa2268c2a6657c646d94b440a2208a6030000f600d9115dca9a5faf7"
+        },
+        "mars-8.bin": {
+          "bytes": 569712,
+          "sha256": "526308b74966fd86344f1bafadc6ea336950ce7a863948ca71e76e35e540bdc4"
+        },
+        "mars-9.bin": {
+          "bytes": 628174,
+          "sha256": "976209484481b567fddd044a90b968cd0771229b5d5cffcba484487365787e2a"
+        },
+        "mars-10.bin": {
+          "bytes": 638548,
+          "sha256": "0e6e225bfce499eee5478f7d7d1c5bccfcfc201192709fdb390451f3e0f7e47b"
+        },
+        "mars-11.bin": {
+          "bytes": 661762,
+          "sha256": "ad63383a0e033820171da0f4b7a8b8df5878002ae2603617a6b4516f6f4009fa"
+        },
+        "mars-12.bin": {
+          "bytes": 705535,
+          "sha256": "4866d795c942f3b25e41cc6a5cc25876acbadd84a6910aa78b587f790f4c131c"
+        },
+        "mars-13.bin": {
+          "bytes": 686878,
+          "sha256": "7ffc2d9a172ba982fa43f82f9811a83e35eb3434caf5a8c4c02ac2b39481e5be"
+        },
+        "mars-14.bin": {
+          "bytes": 584357,
+          "sha256": "bdd518584b9076de1476cb08bfb38524a551909481475ae4d891da6a4ef1f204"
+        },
+        "mars-15.bin": {
+          "bytes": 583854,
+          "sha256": "a3568ad32646713cf47ec65c9fd28057dbb77074017f75c70cbd9d8a135a014b"
+        },
+        "mars-16.bin": {
+          "bytes": 692330,
+          "sha256": "c8170983c86c3fe40447c557d16ebe1f306193e0644f276f323dbb3b21e79a74"
+        },
+        "mars-17.bin": {
+          "bytes": 645493,
+          "sha256": "5b1f40372fb76c9c5f2fdf013fa3a236fbb8fe86a9dffdac2636068cfa3ee122"
+        },
+        "mars-18.bin": {
+          "bytes": 688210,
+          "sha256": "91464252b79caefdb5ca64e711a682f29b4c994868be0c078a278332a2e92287"
+        },
+        "mars-19.bin": {
+          "bytes": 715432,
+          "sha256": "1ce9fdc9fc273822a3550caba23c9c93455b842f5ea3541d0609ea7c77bcdd43"
+        },
+        "mars-20.bin": {
+          "bytes": 693007,
+          "sha256": "12455721ae3d966a57511827df44a3224fc0310f8765450a4bec3612a078ca70"
+        },
+        "mars-21.bin": {
+          "bytes": 714474,
+          "sha256": "a07f9f69df6b087985aa25fdcbd100611019ffbd0673d2896d9f81c6e5b134bc"
+        },
+        "mars-22.bin": {
+          "bytes": 694280,
+          "sha256": "2135c2449eeab1b8bf97f4fad84733a3320bc2e68dee339523e7ddc23884e16c"
+        },
+        "mars-23.bin": {
+          "bytes": 700711,
+          "sha256": "900800180e9e0d07173e35cc90643e643c17129ba238046ee22112e95dd608de"
+        },
+        "mars-24.bin": {
+          "bytes": 558436,
+          "sha256": "71f74d2a6cbc79de2342ca65de459ed8db3e4b9202623da07cff858882c0d6e8"
+        },
+        "mars-25.bin": {
+          "bytes": 551155,
+          "sha256": "76c8ce82ea8c0321aa161d5cf5774d6460af9239630233bd70d83be8f1145a8e"
+        },
+        "mars-26.bin": {
+          "bytes": 601828,
+          "sha256": "339309eaa8b26dcd755b1a25647e7e23dc7b808c198f7856883346dc50e211a4"
+        },
+        "mars-27.bin": {
+          "bytes": 589876,
+          "sha256": "ace8c98dacf19d234f6908c55ecc63d1eb55ea02f3c7abade617db45ba575255"
+        },
+        "mars-28.bin": {
+          "bytes": 578986,
+          "sha256": "997755cd4a851bea3973b27e8e4a4dbbe00bfbf73258a653bfd2b19cae3417c9"
+        },
+        "mars-29.bin": {
+          "bytes": 578927,
+          "sha256": "fe219700946005059ba4a255af011ba2196b74f900e0f7f4f09bbd9fb50eaf8d"
+        },
+        "mars-30.bin": {
+          "bytes": 594111,
+          "sha256": "9989307cc8f3432f692bc5b2fef8c94d464401aceddaa96d348eaddade2fe3ce"
+        },
+        "mars-31.bin": {
+          "bytes": 566206,
+          "sha256": "eb661163c2a41aa3e9549ecc57a9bd43d7e19314ba8fbdc195c51aa08244573c"
+        }
+      },
+      "samples": {
+        "18.65,-133.8": 20.03783999999999,
+        "-13.9,-59.2": -2.599769999999929
+      }
+    }
+  },
+  "observatory": {
+    "sampleCount": 57135,
+    "holdoutCount": 28560,
+    "positionKm": 0.008081427405501872,
+    "velocityKmS": 0.0000030881769031499343,
+    "series": {
+      "jupiter": {
+        "withheld": 1440,
+        "maxPositionKm": 0.00011080019276228932,
+        "maxVelocityKmS": 1.5945801990615635e-8
+      },
+      "io": {
+        "withheld": 2880,
+        "maxPositionKm": 0.00116697508198993,
+        "maxVelocityKmS": 3.1843306928291503e-7
+      },
+      "europa": {
+        "withheld": 1440,
+        "maxPositionKm": 0.008081427405501872,
+        "maxVelocityKmS": 0.0000030881769031499343
+      },
+      "ganymede": {
+        "withheld": 960,
+        "maxPositionKm": 0.0016645983422667408,
+        "maxVelocityKmS": 1.690409308008395e-7
+      },
+      "callisto": {
+        "withheld": 720,
+        "maxPositionKm": 0.0009441858505846244,
+        "maxVelocityKmS": 3.475152356994632e-7
+      },
+      "amalthea": {
+        "withheld": 5760,
+        "maxPositionKm": 0.0023487418233211336,
+        "maxVelocityKmS": 0.0000012845315227753898
+      },
+      "saturn": {
+        "withheld": 1440,
+        "maxPositionKm": 0.000006365682023246211,
+        "maxVelocityKmS": 9.401324858856291e-10
+      },
+      "titan": {
+        "withheld": 720,
+        "maxPositionKm": 0.00011072953892334253,
+        "maxVelocityKmS": 4.5516600974984354e-9
+      },
+      "enceladus": {
+        "withheld": 2880,
+        "maxPositionKm": 0.000503542589352609,
+        "maxVelocityKmS": 1.215963446595234e-7
+      },
+      "mimas": {
+        "withheld": 4320,
+        "maxPositionKm": 0.006972346015381211,
+        "maxVelocityKmS": 0.0000030743895618495803
+      },
+      "tethys": {
+        "withheld": 2160,
+        "maxPositionKm": 0.0014399907632830968,
+        "maxVelocityKmS": 3.0666379962504116e-7
+      },
+      "dione": {
+        "withheld": 1440,
+        "maxPositionKm": 0.001091987307560491,
+        "maxVelocityKmS": 1.6995651320009073e-7
+      },
+      "rhea": {
+        "withheld": 960,
+        "maxPositionKm": 0.0010340149266246654,
+        "maxVelocityKmS": 1.0224112772721477e-7
+      },
+      "hyperion": {
+        "withheld": 720,
+        "maxPositionKm": 0.00013901612998441144,
+        "maxVelocityKmS": 7.568386850901516e-9
+      },
+      "iapetus": {
+        "withheld": 720,
+        "maxPositionKm": 0.00006729503491815662,
+        "maxVelocityKmS": 1.9890772358742767e-9
+      }
+    },
+    "tiles": 64,
+    "highDEM": {
+      "moon 0.675,23.47": -1.9210339999999988,
+      "moon -43.3,-11.36": -1.8052779999998865,
+      "mars 18.65,-133.8": 20.03783999999999,
+      "mars -13.9,-59.2": -2.599769999999929
+    },
+    "eclipses": {
+      "io": "2026-12-14T12:25:52.292Z",
+      "europa": "2026-12-13T13:38:51.168Z",
+      "amalthea": "2026-12-13T14:34:25.347Z",
+      "enceladus": "2026-12-14T08:00:55.312Z"
+    },
+    "auroraChangedChannels": 8141
+  },
+  "kernel": {
+    "kernel": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+    "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "frame": "J2000",
+    "start": 2396752.5,
+    "end": 2506352.5,
+    "emrat": 81.30056822149722,
+    "unit": 0.000001,
+    "segments": {
+      "mercury": {
+        "chunk": 0,
+        "off": 0,
+        "days": 8,
+        "size": 51,
+        "widths": [
+          6,
+          6,
+          6,
+          5,
+          5,
+          4,
+          4,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "venus": {
+        "chunk": 0,
+        "off": 2096100,
+        "days": 16,
+        "size": 39,
+        "widths": [
+          6,
+          6,
+          6,
+          5,
+          4,
+          4,
+          3,
+          2,
+          2,
+          1
+        ]
+      },
+      "emb": {
+        "chunk": 1,
+        "off": 0,
+        "days": 16,
+        "size": 42,
+        "widths": [
+          7,
+          6,
+          6,
+          5,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mars": {
+        "chunk": 1,
+        "off": 863100,
+        "days": 32,
+        "size": 41,
+        "widths": [
+          7,
+          6,
+          6,
+          5,
+          4,
+          4,
+          3,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "jupiter": {
+        "chunk": 1,
+        "off": 1284375,
+        "days": 32,
+        "size": 29,
+        "widths": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      "saturn": {
+        "chunk": 1,
+        "off": 1582350,
+        "days": 32,
+        "size": 27,
+        "widths": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          1,
+          1
+        ]
+      },
+      "uranus": {
+        "chunk": 1,
+        "off": 1859775,
+        "days": 32,
+        "size": 24,
+        "widths": [
+          7,
+          6,
+          5,
+          3,
+          2,
+          1
+        ]
+      },
+      "neptune": {
+        "chunk": 1,
+        "off": 2106375,
+        "days": 32,
+        "size": 24,
+        "widths": [
+          7,
+          6,
+          5,
+          3,
+          2,
+          1
+        ]
+      },
+      "pluto": {
+        "chunk": 1,
+        "off": 2352975,
+        "days": 32,
+        "size": 24,
+        "widths": [
+          7,
+          6,
+          5,
+          3,
+          2,
+          1
+        ]
+      },
+      "sun": {
+        "chunk": 1,
+        "off": 2599575,
+        "days": 16,
+        "size": 28,
+        "widths": [
+          6,
+          5,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "moon": {
+        "chunk": 2,
+        "off": 0,
+        "days": 4,
+        "size": 40,
+        "widths": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "chunks": [
+      {
+        "file": "de440s_0.bin",
+        "sha256": "4becf117af25e103f3c64c454718065d50940271392e14977759dce45570a5a9",
+        "size": 2897550
+      },
+      {
+        "file": "de440s_1.bin",
+        "sha256": "ae105eba72b16b974c15fbe5011eec5741523642063fa8673971fd7278f08988",
+        "size": 3174975
+      },
+      {
+        "file": "de440s_2.bin",
+        "sha256": "cd677766ec1f65d4bac2c73e1698e8ebab962719b7d96e817ebfe0ff27956149",
+        "size": 3288000
+      }
+    ]
+  },
+  "catalog": {
+    "mercury": {
+      "name": "Mercury",
+      "r": 2439.4,
+      "mass": 3.3010299999999994e+23,
+      "density": 5.4289,
+      "spin": 58.6462,
+      "period": 87.969257175,
+      "g": 3.7,
+      "esc": 4.25,
+      "elements": [
+        0.38709927,
+        0.20563593,
+        7.00497902,
+        252.2503235,
+        77.45779628,
+        48.33076593
+      ],
+      "rates": [
+        3.7e-7,
+        0.00001906,
+        -0.00594749,
+        149472.67411175,
+        0.16047689,
+        -0.12534081
+      ],
+      "e": 0.20563593,
+      "a": 57909226.54152438
+    },
+    "venus": {
+      "name": "Venus",
+      "r": 6051.8,
+      "mass": 4.867309999999999e+24,
+      "density": 5.243,
+      "spin": -243.018,
+      "period": 224.700799215,
+      "g": 8.87,
+      "esc": 10.36,
+      "elements": [
+        0.72333566,
+        0.00677672,
+        3.39467605,
+        181.9790995,
+        131.60246718,
+        76.67984255
+      ],
+      "rates": [
+        0.0000039,
+        -0.00004107,
+        -0.0007889,
+        58517.81538729,
+        0.00268329,
+        -0.27769418
+      ],
+      "e": 0.00677672,
+      "a": 108209474.53737916
+    },
+    "earth": {
+      "name": "Earth",
+      "r": 6371.0084,
+      "mass": 5.97217e+24,
+      "density": 5.5134,
+      "spin": 0.99726968,
+      "period": 365.25635535,
+      "g": 9.8,
+      "esc": 11.19,
+      "elements": [
+        1.00000261,
+        0.01671123,
+        -0.00001531,
+        100.46457166,
+        102.93768193,
+        0
+      ],
+      "rates": [
+        0.00000562,
+        -0.00004392,
+        -0.01294668,
+        35999.37244981,
+        0.32327364,
+        0
+      ],
+      "e": 0.01671123,
+      "a": 149598261.1504425
+    },
+    "mars": {
+      "name": "Mars",
+      "r": 3389.5,
+      "mass": 6.41691e+23,
+      "density": 3.934,
+      "spin": 1.02595676,
+      "period": 686.9795859000001,
+      "g": 3.71,
+      "esc": 5.03,
+      "elements": [
+        1.52371034,
+        0.0933941,
+        1.84969142,
+        -4.55343205,
+        -23.94362959,
+        49.55953891
+      ],
+      "rates": [
+        0.00001847,
+        0.00007882,
+        -0.00813131,
+        19140.30268499,
+        0.44441088,
+        -0.29257343
+      ],
+      "e": 0.0933941,
+      "a": 227943822.42757303
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "r": 69911,
+      "mass": 1.898125e+27,
+      "density": 1.3262,
+      "spin": 0.41354,
+      "period": 4332.82012875,
+      "g": 24.79,
+      "esc": 60.2,
+      "elements": [
+        5.202887,
+        0.04838624,
+        1.30439695,
+        34.39644051,
+        14.72847983,
+        100.47390909
+      ],
+      "rates": [
+        -0.00011607,
+        -0.00013253,
+        -0.00183714,
+        3034.74612775,
+        0.21252668,
+        0.20469106
+      ],
+      "e": 0.04838624,
+      "a": 778340816.6927108
+    },
+    "saturn": {
+      "name": "Saturn",
+      "r": 58232,
+      "mass": 5.68317e+26,
+      "density": 0.6871,
+      "spin": 0.44401,
+      "period": 10755.6986445,
+      "g": 10.44,
+      "esc": 36.09,
+      "elements": [
+        9.53667594,
+        0.05386179,
+        2.48599187,
+        49.95424423,
+        92.59887831,
+        113.66242448
+      ],
+      "rates": [
+        -0.0012506,
+        -0.00050991,
+        0.00193609,
+        1222.49362201,
+        -0.41897216,
+        -0.28867794
+      ],
+      "e": 0.05386179,
+      "a": 1426666414.179921
+    },
+    "uranus": {
+      "name": "Uranus",
+      "r": 25362,
+      "mass": 8.68099e+25,
+      "density": 1.27,
+      "spin": -0.71833,
+      "period": 30687.1530015,
+      "g": 8.87,
+      "esc": 21.38,
+      "elements": [
+        19.18916464,
+        0.04725744,
+        0.77263783,
+        313.23810451,
+        170.9542763,
+        74.01692503
+      ],
+      "rates": [
+        -0.00196176,
+        -0.00004397,
+        -0.00242939,
+        428.48202785,
+        0.40805281,
+        0.04240589
+      ],
+      "e": 0.04725744,
+      "a": 2870658170.655732
+    },
+    "neptune": {
+      "name": "Neptune",
+      "r": 24622,
+      "mass": 1.024092e+26,
+      "density": 1.638,
+      "spin": 0.67125,
+      "period": 60190.029630000005,
+      "g": 11.15,
+      "esc": 23.56,
+      "elements": [
+        30.06992276,
+        0.00859048,
+        1.77004347,
+        -55.12002969,
+        44.96476227,
+        131.78422574
+      ],
+      "rates": [
+        0.00026291,
+        0.00005105,
+        0.00035372,
+        218.45945325,
+        -0.32241464,
+        -0.00508664
+      ],
+      "e": 0.00859048,
+      "a": 4498396417.009467
+    },
+    "ceres": {
+      "name": "Ceres",
+      "r": 469.7,
+      "mass": 938416000000000000000,
+      "density": 2.162,
+      "spin": 0.37809042,
+      "period": 1683.8025,
+      "g": 0.27,
+      "esc": 0.51
+    },
+    "pluto": {
+      "name": "Pluto",
+      "r": 1188.3,
+      "mass": 1.30246e+22,
+      "density": 1.853,
+      "spin": -6.3872,
+      "period": 90553.0174125,
+      "g": 0.62,
+      "esc": 1.21
+    },
+    "eris": {
+      "name": "Eris",
+      "r": 1200,
+      "mass": 1.66e+22,
+      "density": 2.3,
+      "spin": 1.079,
+      "period": 203648.78999999998,
+      "g": 0.77,
+      "esc": 1.36
+    },
+    "makemake": {
+      "name": "Makemake",
+      "r": 714,
+      "mass": 3.1e+21,
+      "density": 2.1,
+      "spin": 0.937,
+      "period": 112328.985,
+      "g": 0.4,
+      "esc": 0.76
+    },
+    "haumea": {
+      "name": "Haumea",
+      "r": 715,
+      "mass": 4.006e+21,
+      "density": 2.6,
+      "spin": 0.1631,
+      "period": 104026.8525,
+      "g": 0.35,
+      "esc": 0.78
+    },
+    "moon": {
+      "name": "Moon",
+      "parent": "earth",
+      "r": 1737.4,
+      "mass": 7.345789071513118e+22,
+      "density": 3.344,
+      "spin": 27.322,
+      "period": 27.322,
+      "a": 384400,
+      "e": 0.0554,
+      "sat": [
+        318.15,
+        135.27,
+        5.16,
+        125.08,
+        27.322,
+        5.997,
+        18.6,
+        null,
+        null,
+        null
+      ],
+      "frame": "ecliptic",
+      "epoch": "2000-01-01.5",
+      "ref": "DE405/LE405"
+    },
+    "phobos": {
+      "name": "Phobos",
+      "parent": "mars",
+      "r": 11.08,
+      "mass": 10618341998411820,
+      "density": 1.872,
+      "spin": 0.3187,
+      "period": 0.3187,
+      "a": 9375,
+      "e": 0.015,
+      "sat": [
+        216.3,
+        189.7,
+        1.1,
+        169.2,
+        0.3187,
+        1.1,
+        2.3,
+        317.7,
+        52.9,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "MAR099"
+    },
+    "deimos": {
+      "name": "Deimos",
+      "parent": "mars",
+      "r": 6.2,
+      "mass": 1441349654645431,
+      "density": 1.471,
+      "spin": 1.2625,
+      "period": 1.2625,
+      "a": 23457,
+      "e": 0,
+      "sat": [
+        0,
+        205,
+        1.8,
+        54.3,
+        1.2625,
+        0,
+        56.2,
+        316.6,
+        53.5,
+        0.9
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "MAR099"
+    },
+    "io": {
+      "name": "Io",
+      "parent": "jupiter",
+      "r": 1821.49,
+      "mass": 8.929648757173036e+22,
+      "density": 3.5276,
+      "spin": 1.762732,
+      "period": 1.762732,
+      "a": 421800,
+      "e": 0.004,
+      "sat": [
+        49.1,
+        330.9,
+        0,
+        0,
+        1.762732,
+        1.333,
+        0,
+        268.1,
+        64.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "JUP365"
+    },
+    "europa": {
+      "name": "Europa",
+      "parent": "jupiter",
+      "r": 1560.8,
+      "mass": 4.7985737830184444e+22,
+      "density": 3.013,
+      "spin": 3.525463,
+      "period": 3.525463,
+      "a": 671100,
+      "e": 0.009,
+      "sat": [
+        45,
+        345.4,
+        0.5,
+        184,
+        3.525463,
+        1.394,
+        30.202,
+        268.1,
+        64.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "JUP365"
+    },
+    "ganymede": {
+      "name": "Ganymede",
+      "parent": "jupiter",
+      "r": 2631.2,
+      "mass": 1.4814786194806946e+23,
+      "density": 1.9416,
+      "spin": 7.155588,
+      "period": 7.155588,
+      "a": 1070400,
+      "e": 0.001,
+      "sat": [
+        198.3,
+        324.8,
+        0.2,
+        58.5,
+        7.155588,
+        68.301,
+        137.812,
+        268.2,
+        64.6,
+        0.1
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "JUP365"
+    },
+    "callisto": {
+      "name": "Callisto",
+      "parent": "jupiter",
+      "r": 2410.3,
+      "mass": 1.075660878294353e+23,
+      "density": 1.834,
+      "spin": 16.69044,
+      "period": 16.69044,
+      "a": 1882700,
+      "e": 0.007,
+      "sat": [
+        43.8,
+        87.4,
+        0.3,
+        309.1,
+        16.69044,
+        277.921,
+        577.264,
+        268.7,
+        64.8,
+        0.4
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "JUP365"
+    },
+    "amalthea": {
+      "name": "Amalthea",
+      "parent": "jupiter",
+      "r": 83.5,
+      "mass": 2465576914432974300,
+      "density": 1.0111,
+      "spin": 0.499918,
+      "period": 0.499918,
+      "a": 181400,
+      "e": 0.003,
+      "sat": [
+        180.1,
+        310.6,
+        0.4,
+        282.9,
+        0.499918,
+        0.196,
+        0.393,
+        268.1,
+        64.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "JUP365"
+    },
+    "mimas": {
+      "name": "Mimas",
+      "parent": "saturn",
+      "r": 198.2,
+      "mass": 37509401735013420000,
+      "density": 1.1501,
+      "spin": 0.942422,
+      "period": 0.942422,
+      "a": 186000,
+      "e": 0.02,
+      "sat": [
+        160.4,
+        275.3,
+        1.6,
+        66.2,
+        0.942422,
+        0.493,
+        0.986,
+        40.6,
+        83.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "enceladus": {
+      "name": "Enceladus",
+      "parent": "saturn",
+      "r": 252.1,
+      "mass": 108031853527710780000,
+      "density": 1.6097,
+      "spin": 1.370218,
+      "period": 1.370218,
+      "a": 238400,
+      "e": 0.005,
+      "sat": [
+        119.5,
+        57,
+        0,
+        0,
+        1.370218,
+        2.916,
+        0,
+        40.6,
+        83.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "tethys": {
+      "name": "Tethys",
+      "parent": "saturn",
+      "r": 531.1,
+      "mass": 617495917174834900000,
+      "density": 0.984,
+      "spin": 1.887802,
+      "period": 1.887802,
+      "a": 295000,
+      "e": 0.001,
+      "sat": [
+        335.3,
+        0,
+        1.1,
+        273,
+        1.887802,
+        0.005,
+        4.982,
+        40.6,
+        83.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "dione": {
+      "name": "Dione",
+      "parent": "saturn",
+      "r": 561.4,
+      "mass": 1.095486717708224e+21,
+      "density": 1.4781,
+      "spin": 2.736916,
+      "period": 2.736916,
+      "a": 377700,
+      "e": 0.002,
+      "sat": [
+        116,
+        212,
+        0,
+        0,
+        2.736916,
+        11.698,
+        0,
+        40.6,
+        83.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "rhea": {
+      "name": "Rhea",
+      "parent": "saturn",
+      "r": 763.5,
+      "mass": 2.3064853243036725e+21,
+      "density": 1.2372,
+      "spin": 4.517503,
+      "period": 4.517503,
+      "a": 527200,
+      "e": 0.001,
+      "sat": [
+        44.3,
+        31.5,
+        0.3,
+        133.7,
+        4.517503,
+        33.939,
+        35.775,
+        40.6,
+        83.5,
+        0
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "titan": {
+      "name": "Titan",
+      "parent": "saturn",
+      "r": 2574.76,
+      "mass": 1.3451803335181217e+23,
+      "density": 1.8814,
+      "spin": 15.945448,
+      "period": 15.945448,
+      "a": 1221900,
+      "e": 0.029,
+      "sat": [
+        78.3,
+        11.7,
+        0.3,
+        78.6,
+        15.945448,
+        346.68,
+        687.37,
+        36.4,
+        84,
+        0.6
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "hyperion": {
+      "name": "Hyperion",
+      "parent": "saturn",
+      "r": 135,
+      "mass": 5550994111742055000,
+      "density": 0.5386,
+      "spin": 21.276658,
+      "period": 21.276658,
+      "a": 1481500,
+      "e": 0.105,
+      "sat": [
+        214,
+        122.9,
+        0.6,
+        87.1,
+        21.276658,
+        20.843,
+        257.625,
+        40.2,
+        83.6,
+        0.1
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "iapetus": {
+      "name": "Iapetus",
+      "parent": "saturn",
+      "r": 734.3,
+      "mass": 1.805659170250064e+21,
+      "density": 1.0887,
+      "spin": 79.331002,
+      "period": 79.331002,
+      "a": 3561700,
+      "e": 0.028,
+      "sat": [
+        254.5,
+        74.8,
+        7.6,
+        86.5,
+        79.331002,
+        1662.9,
+        3130.302,
+        288.7,
+        78.9,
+        14.8
+      ],
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5",
+      "ref": "SAT441"
+    },
+    "ariel": {
+      "name": "Ariel",
+      "parent": "uranus",
+      "r": 578.9,
+      "mass": 1.2510675276808056e+21,
+      "density": 1.539,
+      "spin": 2.520379,
+      "period": 2.520379,
+      "a": 190929,
+      "e": 0.001,
+      "sat": [
+        9.6,
+        193.5,
+        0,
+        0,
+        2.520379,
+        28.901,
+        0,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "URA182"
+    },
+    "umbriel": {
+      "name": "Umbriel",
+      "parent": "uranus",
+      "r": 584.7,
+      "mass": 1.2750400791094197e+21,
+      "density": 1.523,
+      "spin": 4.144177,
+      "period": 4.144177,
+      "a": 265986,
+      "e": 0.004,
+      "sat": [
+        183.4,
+        253,
+        0.1,
+        174.8,
+        4.144177,
+        64.126,
+        129.945,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "URA182"
+    },
+    "titania": {
+      "name": "Titania",
+      "parent": "uranus",
+      "r": 788.9,
+      "mass": 3.3996074494703567e+21,
+      "density": 1.653,
+      "spin": 8.705869,
+      "period": 8.705869,
+      "a": 436298,
+      "e": 0.002,
+      "sat": [
+        184,
+        68.1,
+        0.1,
+        29.5,
+        8.705869,
+        579.928,
+        1644.649,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "URA182"
+    },
+    "oberon": {
+      "name": "Oberon",
+      "parent": "uranus",
+      "r": 761.4,
+      "mass": 3.075978005184064e+21,
+      "density": 1.664,
+      "spin": 13.463237,
+      "period": 13.463237,
+      "a": 583511,
+      "e": 0.002,
+      "sat": [
+        132.2,
+        143.6,
+        0.1,
+        76.8,
+        13.463237,
+        158.604,
+        192.798,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "URA182"
+    },
+    "miranda": {
+      "name": "Miranda",
+      "parent": "uranus",
+      "r": 235.8,
+      "mass": 64426231964400755000,
+      "density": 1.178,
+      "spin": 1.413479,
+      "period": 1.413479,
+      "a": 129846,
+      "e": 0.001,
+      "sat": [
+        154.8,
+        73,
+        4.4,
+        100.9,
+        1.413479,
+        8.939,
+        17.787,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "URA182"
+    },
+    "triton": {
+      "name": "Triton",
+      "parent": "neptune",
+      "r": 1352.6,
+      "mass": 2.1402925550244972e+22,
+      "density": 2.0649,
+      "spin": 5.8792,
+      "period": 5.8792,
+      "a": 354800,
+      "e": 0,
+      "sat": [
+        0,
+        63,
+        157.3,
+        177.7,
+        5.8792,
+        675.2,
+        299.4,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "NEP098"
+    },
+    "proteus": {
+      "name": "Proteus",
+      "parent": "neptune",
+      "r": 208,
+      "mass": 38706980507319116000,
+      "density": 1.0269,
+      "spin": 1.1229,
+      "period": 1.1229,
+      "a": 117700,
+      "e": 0.001,
+      "sat": [
+        357.2,
+        297.4,
+        0.6,
+        355.5,
+        1.1229,
+        6.5,
+        13.1,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "NEP098"
+    },
+    "nereid": {
+      "name": "Nereid",
+      "parent": "neptune",
+      "r": 170,
+      "mass": 0,
+      "density": null,
+      "spin": 360.133039,
+      "period": 360.133039,
+      "a": 5513900,
+      "e": 0.751,
+      "sat": [
+        296.8,
+        318.5,
+        5.1,
+        319.5,
+        360.133039,
+        7990.433,
+        9426.334,
+        null,
+        null,
+        null
+      ],
+      "frame": "ecliptic",
+      "epoch": "2020-01-01.0",
+      "ref": "NEP105"
+    },
+    "charon": {
+      "name": "Charon",
+      "parent": "pluto",
+      "r": 606,
+      "mass": 1.5896798166099815e+21,
+      "density": 1.853,
+      "spin": 6.387222,
+      "period": 6.387222,
+      "a": 19600,
+      "e": 0,
+      "sat": [
+        0,
+        304.1,
+        0,
+        0,
+        6.387222,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5",
+      "ref": "PLU060"
+    }
+  },
+  "small": {
+    "ceres": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=1&full-prec=true&phys-par=true",
+      "epoch": 2461200.5,
+      "ref": "48",
+      "e": 0.07969229514816586,
+      "a": 2.765552595034094,
+      "q": 2.545159361382861,
+      "i": 10.58802780183462,
+      "om": 80.24862682043221,
+      "w": 73.29421453021587,
+      "ma": 274.4193463761342,
+      "tp": 2461599.841466614,
+      "per": 1679.853119758983,
+      "n": 0.21430445064843,
+      "ad": 2.985945828685327,
+      "phys": {
+        "H": "3.34",
+        "G": "0.12",
+        "diameter": "939.4",
+        "extent": "964.4 x 964.2 x 891.8",
+        "GM": "62.6284",
+        "density": "2.162",
+        "rot_per": "9.074170",
+        "pole": "291.421/66.758",
+        "albedo": "0.090",
+        "BV": "0.713",
+        "UB": "0.426",
+        "spec_T": "G",
+        "spec_B": "C"
+      }
+    },
+    "pluto": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&full-prec=true&phys-par=true",
+      "epoch": 2457588.5,
+      "ref": "1",
+      "e": 0.2518378778576892,
+      "a": 39.58862938517124,
+      "q": 29.61871297351516,
+      "i": 17.14771140999114,
+      "om": 110.2923840543057,
+      "w": 113.7090015158565,
+      "ma": 38.68366347318184,
+      "tp": 2447812.094159956,
+      "per": 90981.71647718345,
+      "n": 0.003956838955553025,
+      "ad": 49.55854579682732,
+      "phys": {
+        "H": "-0.55",
+        "rot_per": "153.2935"
+      }
+    },
+    "eris": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&full-prec=true&phys-par=true",
+      "epoch": 2461200.5,
+      "ref": "103",
+      "e": 0.4382385347971672,
+      "a": 67.93394687853566,
+      "q": 38.16267353549761,
+      "i": 43.9258279471791,
+      "om": 36.00477044417249,
+      "w": 150.7949235840312,
+      "ma": 211.774434275007,
+      "tp": 2545407.716847013,
+      "per": 204516.6629430732,
+      "n": 0.001760247770619088,
+      "ad": 97.70522022157373,
+      "phys": {
+        "H": "-1.26",
+        "rot_per": "25.9"
+      }
+    },
+    "haumea": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136108&full-prec=true&phys-par=true",
+      "epoch": 2461200.5,
+      "ref": "132",
+      "e": 0.1944430148898797,
+      "a": 43.06029023650952,
+      "q": 34.68751758088936,
+      "i": 28.20847393040364,
+      "om": 121.7860561329425,
+      "w": 240.6905472508661,
+      "ma": 223.2104118812299,
+      "tp": 2500416.599615283,
+      "per": 103208.1173403618,
+      "n": 0.003488097731816818,
+      "ad": 51.43306289212968,
+      "phys": {
+        "H": "0.14",
+        "rot_per": "3.9154"
+      }
+    },
+    "makemake": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&full-prec=true&phys-par=true",
+      "epoch": 2461200.5,
+      "ref": "130",
+      "e": 0.1588889953992523,
+      "a": 45.57093317300052,
+      "q": 38.33021338173601,
+      "i": 29.02785603743067,
+      "om": 79.2948338209406,
+      "w": 297.0922733397207,
+      "ma": 169.9379962048232,
+      "tp": 2408158.6940986165,
+      "per": 112364.8068762869,
+      "n": 0.003203850120050116,
+      "ad": 52.81165296426503,
+      "phys": {
+        "H": "-0.25",
+        "rot_per": "22.8266"
+      }
+    },
+    "halley": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=1P&full-prec=true&phys-par=true",
+      "epoch": 2439875.5,
+      "ref": "75",
+      "e": 0.9679359956953211,
+      "a": 17.92863504856923,
+      "q": 0.5748638313743413,
+      "i": 162.1905300439129,
+      "om": 59.09894720612437,
+      "w": 112.2414314637764,
+      "ma": 274.3823371366792,
+      "tp": 2446469.9736161465,
+      "per": 27728.04608790421,
+      "n": 0.01298324443268444,
+      "ad": 35.28240626576412,
+      "phys": {
+        "M1": "5.5",
+        "K1": "8.0",
+        "M2": "13.6",
+        "K2": "5.0",
+        "PC": "0.03",
+        "diameter": "11.0",
+        "extent": "14.9x8.2",
+        "albedo": "0.04"
+      }
+    },
+    "bennu": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=101955&full-prec=true&phys-par=true",
+      "epoch": 2455562.5,
+      "ref": "118",
+      "e": 0.2037450762416414,
+      "a": 1.126391025894812,
+      "q": 0.8968944004459729,
+      "i": 6.03494377024794,
+      "om": 2.06086619569642,
+      "w": 66.22306084084298,
+      "ma": 101.703952002457,
+      "tp": 2455439.1419408727,
+      "per": 436.6487281120201,
+      "n": 0.8244613503320309,
+      "ad": 1.355887651343651,
+      "phys": {
+        "H": "20.21",
+        "G": "-0.031",
+        "diameter": "0.48444",
+        "extent": "0.5047 x 0.4918 x 0.4567",
+        "GM": "4.8904e-9",
+        "density": "1.194",
+        "rot_per": "4.296061",
+        "rot_acc": "6.34e-8",
+        "pole": "85.4522/-60.3678",
+        "albedo": "0.044",
+        "I": "300",
+        "BV": "0.64",
+        "UB": "0.16",
+        "IR": "-0.33",
+        "spec_B": "B"
+      }
+    },
+    "ryugu": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=162173&full-prec=true&phys-par=true",
+      "epoch": 2461200.5,
+      "ref": "270",
+      "e": 0.1910730046480051,
+      "a": 1.190918932702464,
+      "q": 0.9633664739388087,
+      "i": 5.866442486408568,
+      "om": 251.2897123995624,
+      "w": 211.608993811871,
+      "ma": 62.34067409463987,
+      "tp": 2461118.2964223134,
+      "per": 474.7027265420688,
+      "n": 0.7583693538530714,
+      "ad": 1.418471391466119,
+      "phys": {
+        "H": "19.55",
+        "diameter": "0.896",
+        "extent": "1.004x0.876",
+        "GM": "3.00e-8",
+        "density": "1.19",
+        "rot_per": "7.63262",
+        "pole": "96.3956/-66.3937",
+        "albedo": "0.045",
+        "spec_B": "Cb"
+      }
+    },
+    "vesta": {
+      "source": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=4&full-prec=true&phys-par=true",
+      "epoch": 2461200.5,
+      "ref": "36",
+      "e": 0.09020374382834395,
+      "a": 2.361365965127599,
+      "q": 2.148361914524259,
+      "i": 7.143925545058711,
+      "om": 103.701293265032,
+      "w": 151.4686478221564,
+      "ma": 81.19015607686903,
+      "tp": 2460901.587379843,
+      "per": 1325.389042911101,
+      "n": 0.2716183613599909,
+      "ad": 2.574370015730939,
+      "phys": {
+        "H": "3.25",
+        "G": "0.32",
+        "diameter": "522.77",
+        "extent": "569.24 x 554.48 x 452.66",
+        "GM": "17.2882844",
+        "density": "3.460",
+        "rot_per": "5.3421276322",
+        "pole": "309.06110/42.232386",
+        "albedo": "0.4228",
+        "BV": "0.782",
+        "UB": "0.492",
+        "spec_T": "V",
+        "spec_B": "V"
+      }
+    }
+  },
+  "stars": {
+    "count": 5044,
+    "credit": "Olaf Frohn, D3 Celestial, stars.6, see dist/lib/stars.txt"
+  },
+  "missions": [
+    {
+      "id": "voyager1",
+      "name": "Voyager 1",
+      "zh": "旅行者一号",
+      "source": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "events": [
+        [
+          "1977-09-05",
+          "earth",
+          "从卡纳维拉尔角升空",
+          "Launch from Cape Canaveral"
+        ],
+        [
+          "1979-03-05",
+          "jupiter",
+          "飞掠木星",
+          "Jupiter flyby"
+        ],
+        [
+          "1980-11-12",
+          "saturn",
+          "飞掠土星",
+          "Saturn flyby"
+        ],
+        [
+          "1990-02-14",
+          "earth",
+          "拍摄《暗淡蓝点》",
+          "Pale Blue Dot portrait"
+        ],
+        [
+          "2012-08-25",
+          "sun",
+          "穿越日球层顶",
+          "Heliopause crossing"
+        ]
+      ],
+      "note": "15 天间隔。1981 年前用近似拼接圆锥曲线，1992 年 4 月后为外推。",
+      "noteEn": "15 d spacing. Approximate patched conics before 1981, extrapolated after April 1992.",
+      "forecastSince": "1992-04-25",
+      "additionalSources": [
+        "https://www.nasa.gov/history/45-years-ago-voyager-1-begins-its-epic-journey-to-the-outer-planets-and-beyond/",
+        "https://science.nasa.gov/resource/voyager-1s-pale-blue-dot/"
+      ],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-31&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271977-09-06%27&STOP_TIME=%272026-12-12%27&STEP_SIZE=%2715+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "Voyager_1_ST+refit2022_m",
+      "step": "15 d",
+      "apiVersion": "1.2",
+      "revision": "Aug 19, 2022",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 1200,
+      "from": 2443392.5,
+      "until": 2461377.5
+    },
+    {
+      "id": "voyager2",
+      "name": "Voyager 2",
+      "zh": "旅行者二号",
+      "source": "https://science.nasa.gov/mission/voyager/voyager-2/",
+      "events": [
+        [
+          "1977-08-20",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "1979-07-09",
+          "jupiter",
+          "飞掠木星",
+          "Jupiter flyby"
+        ],
+        [
+          "1981-08-26",
+          "saturn",
+          "飞掠土星",
+          "Saturn flyby UTC"
+        ],
+        [
+          "1986-01-24",
+          "uranus",
+          "飞掠天王星",
+          "Uranus flyby"
+        ],
+        [
+          "1989-08-25",
+          "neptune",
+          "飞掠海王星",
+          "Neptune flyby"
+        ],
+        [
+          "2018-11-05",
+          "sun",
+          "穿越日球层顶",
+          "Heliopause crossing"
+        ]
+      ],
+      "note": "5 天间隔。海王星飞掠前后为拼接圆锥曲线与跟踪拟合的交界，1992 年 10 月后为外推。",
+      "noteEn": "5 d spacing. Patched conics until 29 Aug 1989, then tracking fit. Extrapolated after October 1992.",
+      "forecastSince": "1992-10-31",
+      "additionalSources": [
+        "https://www.jpl.nasa.gov/missions/voyager-2/",
+        "https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf#page=129"
+      ],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-32&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271977-08-21%27&STOP_TIME=%272026-12-12%27&STEP_SIZE=%275+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "Voyager_2_ST+refit2022_m",
+      "step": "5 d",
+      "apiVersion": "1.2",
+      "revision": "Aug 19, 2022",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 3603,
+      "from": 2443376.5,
+      "until": 2461386.5
+    },
+    {
+      "id": "cassini",
+      "name": "Cassini",
+      "zh": "卡西尼号",
+      "source": "https://science.nasa.gov/mission/cassini/quick-facts/",
+      "events": [
+        [
+          "1997-10-15",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "1998-04-26",
+          "venus",
+          "第一次金星引力助推",
+          "First Venus assist"
+        ],
+        [
+          "1999-06-24",
+          "venus",
+          "第二次金星引力助推",
+          "Second Venus assist"
+        ],
+        [
+          "1999-08-18",
+          "earth",
+          "地球引力助推",
+          "Earth assist"
+        ],
+        [
+          "2000-12-30",
+          "jupiter",
+          "木星引力助推",
+          "Jupiter assist"
+        ],
+        [
+          "2004-07-01",
+          "saturn",
+          "进入土星轨道",
+          "Saturn orbit insertion"
+        ],
+        [
+          "2005-01-14",
+          "titan",
+          "惠更斯号降落土卫六",
+          "Huygens lands on Titan"
+        ],
+        [
+          "2017-09-15",
+          "saturn",
+          "进入土星大气",
+          "Atmospheric entry at Saturn"
+        ]
+      ],
+      "note": "12 小时间隔。卡西尼轨道器的导航重建，细节不足以定位近拱点与卫星飞掠。惠更斯号仅列事件。",
+      "noteEn": "12 h spacing. Orbiter reconstruction, coarse at periapses and moon flybys. Huygens is an event only.",
+      "forecastSince": null,
+      "additionalSources": [
+        "https://science.nasa.gov/mission/cassini/"
+      ],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-82&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271997-10-16%27&STOP_TIME=%272017-09-15+10%3A00%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "cassini_merge",
+      "step": "12 h",
+      "apiVersion": "1.2",
+      "revision": "Sep 28, 2018",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 14549,
+      "from": 2450737.5,
+      "until": 2458011.5
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "zh": "朱诺号",
+      "source": "https://science.nasa.gov/mission/juno/",
+      "events": [
+        [
+          "2011-08-05",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "2013-10-09",
+          "earth",
+          "地球引力助推",
+          "Earth assist"
+        ],
+        [
+          "2016-07-05",
+          "jupiter",
+          "进入木星轨道",
+          "Jupiter orbit insertion UTC"
+        ],
+        [
+          "2021-06-07",
+          "ganymede",
+          "飞掠木卫三",
+          "Ganymede flyby"
+        ],
+        [
+          "2022-09-29",
+          "europa",
+          "飞掠木卫二",
+          "Europa flyby"
+        ],
+        [
+          "2023-12-30",
+          "io",
+          "飞掠木卫一",
+          "Io flyby"
+        ]
+      ],
+      "note": "12 小时间隔。木星近拱点与卫星飞掠欠采样，不能据此量取最近距离。",
+      "noteEn": "12 h spacing. Perijove and moon flybys are undersampled. Do not use to measure closest approach.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-61&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272011-08-06%27&STOP_TIME=%272025-05-01%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "Juno_merged",
+      "step": "12 h",
+      "apiVersion": "1.2",
+      "revision": "Dec 08, 2026",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 10035,
+      "from": 2455779.5,
+      "until": 2460796.5
+    },
+    {
+      "id": "newhorizons",
+      "name": "New Horizons",
+      "zh": "新视野号",
+      "source": "https://science.nasa.gov/mission/new-horizons/",
+      "events": [
+        [
+          "2006-01-19",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "2007-02-28",
+          "jupiter",
+          "木星引力助推",
+          "Jupiter assist"
+        ],
+        [
+          "2015-07-14",
+          "pluto",
+          "飞掠冥王星与卡戎",
+          "Pluto and Charon flyby"
+        ],
+        [
+          "2019-01-01",
+          "sun",
+          "飞掠柯伊伯带天体 Arrokoth",
+          "Arrokoth flyby"
+        ],
+        [
+          "2024-10-01",
+          "sun",
+          "日心距离达到 60 AU",
+          "Reached 60 AU from the Sun"
+        ]
+      ],
+      "note": "5 天间隔。任务导航解的拼接，适合巡航轨道展示，无法解析近飞细节。",
+      "noteEn": "5 d spacing. Merged navigation solutions for cruise visualization. Flybys are not resolved.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-98&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272006-01-20%27&STOP_TIME=%272025-01-01%27&STEP_SIZE=%275+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "NH_merged",
+      "step": "5 d",
+      "apiVersion": "1.2",
+      "revision": "Sep 01, 2026",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 1385,
+      "from": 2453755.5,
+      "until": 2460675.5
+    },
+    {
+      "id": "parker",
+      "name": "Parker Solar Probe",
+      "zh": "帕克太阳探测器",
+      "source": "https://science.nasa.gov/mission/parker-solar-probe/",
+      "events": [
+        [
+          "2018-08-12",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "2018-10-03",
+          "venus",
+          "第一次金星引力助推",
+          "First Venus assist"
+        ],
+        [
+          "2018-11-06",
+          "sun",
+          "第一次通过近日点",
+          "First perihelion"
+        ],
+        [
+          "2021-04-28",
+          "sun",
+          "首次穿入日冕",
+          "First crossing into the corona"
+        ],
+        [
+          "2024-11-06",
+          "venus",
+          "第七次金星引力助推",
+          "Seventh Venus assist"
+        ],
+        [
+          "2024-12-24",
+          "sun",
+          "创纪录的近日点飞越",
+          "Record close approach to the Sun"
+        ]
+      ],
+      "note": "12 小时间隔。跟踪拟合，近日点附近的极值仅供示意。",
+      "noteEn": "12 h spacing. Tracking fit. Extrema near perihelion are illustrative.",
+      "forecastSince": null,
+      "additionalSources": [
+        "https://science.nasa.gov/svs/animation-nasas-parker-solar-probe-enters-solar-atmosphere/",
+        "https://science.nasa.gov/svs/parker-solar-probe-humanitys-closest-encounter-with-the-sun/"
+      ],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-96&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272018-08-13%27&STOP_TIME=%272025-06-20%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "psp_merged",
+      "step": "12 h",
+      "apiVersion": "1.2",
+      "revision": "Dec 11, 2026",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 5007,
+      "from": 2458343.5,
+      "until": 2460846.5
+    },
+    {
+      "id": "pioneer10",
+      "name": "Pioneer 10",
+      "zh": "先驱者十号",
+      "source": "https://science.nasa.gov/mission/pioneer-10/",
+      "events": [
+        [
+          "1972-03-03",
+          "earth",
+          "发射，按世界时",
+          "Launch UTC"
+        ],
+        [
+          "1973-12-04",
+          "jupiter",
+          "飞掠木星",
+          "Jupiter flyby"
+        ],
+        [
+          "1983-06-13",
+          "neptune",
+          "跨越海王星公转轨道的距离",
+          "Crossed the orbital distance of Neptune"
+        ],
+        [
+          "2003-01-23",
+          "earth",
+          "地球收到最后一次信号",
+          "Final signal received on Earth"
+        ]
+      ],
+      "note": "10 天间隔。旧导航解沿用 DE118 时代模型，仅作历史示意。",
+      "noteEn": "10 d spacing. Legacy DE118 era trajectory for historical context only.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-23&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271972-03-04%27&STOP_TIME=%272003-01-24%27&STEP_SIZE=%2710+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "pioneer_10_merged",
+      "step": "10 d",
+      "apiVersion": "1.2",
+      "revision": "Jul 27, 2005",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 1129,
+      "from": 2441380.5,
+      "until": 2452660.5
+    },
+    {
+      "id": "pioneer11",
+      "name": "Pioneer 11",
+      "zh": "先驱者十一号",
+      "source": "https://science.nasa.gov/mission/pioneer-11/",
+      "events": [
+        [
+          "1973-04-06",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "1974-12-03",
+          "jupiter",
+          "飞掠木星",
+          "Jupiter flyby"
+        ],
+        [
+          "1979-09-01",
+          "saturn",
+          "首次近距离探访土星",
+          "First Saturn flyby"
+        ],
+        [
+          "1995-09-30",
+          "earth",
+          "科学运行结束",
+          "Science operations end"
+        ]
+      ],
+      "note": "7 天间隔。旧导航解沿用 DE118 时代模型，仅作历史示意。",
+      "noteEn": "7 d spacing. Legacy DE118 era trajectory for historical context only.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-24&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271973-04-07%27&STOP_TIME=%271995-09-30%27&STEP_SIZE=%277+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "pioneer_11_merged",
+      "step": "7 d",
+      "apiVersion": "1.2",
+      "revision": "Jun 15, 2007",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 1174,
+      "from": 2441779.5,
+      "until": 2449990.5
+    },
+    {
+      "id": "webb",
+      "name": "James Webb",
+      "zh": "韦布空间望远镜",
+      "source": "https://science.nasa.gov/mission/webb/",
+      "events": [
+        [
+          "2021-12-25",
+          "earth",
+          "随阿丽亚娜五号升空",
+          "Ariane 5 launch"
+        ],
+        [
+          "2022-01-24",
+          "earth",
+          "进入日地 L₂ 附近的晕轨道",
+          "Halo orbit insertion near Sun–Earth L₂"
+        ]
+      ],
+      "note": "2 天间隔。戈达德飞行动力学团队重建的轨道。",
+      "noteEn": "2 d spacing. Reconstructed by Goddard Flight Dynamics Facility.",
+      "forecastSince": null,
+      "additionalSources": [
+        "https://science.nasa.gov/blogs/webb/2022/01/24/orbital-insertion-burn-a-success-webb-arrives-at-l2/"
+      ],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-170&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272021-12-26%27&STOP_TIME=%272025-06-20%27&STEP_SIZE=%272+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "JWST_merged",
+      "step": "2 d",
+      "apiVersion": "1.2",
+      "revision": "Dec 08, 2026",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 637,
+      "from": 2459574.5,
+      "until": 2460846.5
+    },
+    {
+      "id": "iss",
+      "name": "ISS",
+      "zh": "国际空间站",
+      "source": "https://www.nasa.gov/international-space-station/unity-module/",
+      "events": [
+        [
+          "1998-11-20",
+          "earth",
+          "曙光号功能货舱发射",
+          "Zarya module launch"
+        ],
+        [
+          "1998-12-06",
+          "earth",
+          "团结号与曙光号对接",
+          "Unity and Zarya joined"
+        ],
+        [
+          "2024-01-01",
+          "earth",
+          "近地轨道回放窗口",
+          "Low Earth orbit replay window"
+        ]
+      ],
+      "note": "2024 年 1 月 1 日 TDB 单日，间隔 3 分钟。基于两行轨道根数，非实时定位。",
+      "noteEn": "3 min spacing on 1 Jan 2024 TDB only. Historical TLE solution, no live tracking.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-125544&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272024-01-01%27&STOP_TIME=%272024-01-02%27&STEP_SIZE=%273+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "iss",
+      "step": "3 m",
+      "apiVersion": "1.2",
+      "revision": "Dec 12, 2026",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 481,
+      "from": 2460310.5,
+      "until": 2460311.5
+    },
+    {
+      "id": "hubble",
+      "name": "Hubble",
+      "zh": "哈勃空间望远镜",
+      "source": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/deployment/",
+      "events": [
+        [
+          "1990-04-24",
+          "earth",
+          "发现号航天飞机升空",
+          "Launch on Discovery"
+        ],
+        [
+          "1990-04-25",
+          "earth",
+          "入轨部署",
+          "Deployment"
+        ],
+        [
+          "2024-01-01",
+          "earth",
+          "近地轨道回放窗口",
+          "Low Earth orbit replay window"
+        ]
+      ],
+      "note": "2024 年 1 月 1 日 TDB 单日，间隔 3 分钟。基于两行轨道根数，非实时定位。",
+      "noteEn": "3 min spacing on 1 Jan 2024 TDB only. Historical TLE solution, no live tracking.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "trajectorySource": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-48&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272024-01-01%27&STOP_TIME=%272024-01-02%27&STEP_SIZE=%273+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "kernel": "hst",
+      "step": "3 m",
+      "apiVersion": "1.2",
+      "revision": "Dec 12, 2026",
+      "frame": "Sun center · J2000 ecliptic · geometric · JD TDB · km, km/s",
+      "count": 481,
+      "from": 2460310.5,
+      "until": 2460311.5
+    },
+    {
+      "id": "apollo11",
+      "name": "Apollo 11",
+      "zh": "阿波罗十一号",
+      "source": "https://www.nasa.gov/mission/apollo-11/",
+      "events": [
+        [
+          "1969-07-16",
+          "earth",
+          "土星五号发射",
+          "Saturn V launch"
+        ],
+        [
+          "1969-07-20",
+          "moon",
+          "鹰号着陆静海",
+          "Eagle lands at Tranquility Base"
+        ],
+        [
+          "1969-07-24",
+          "earth",
+          "指令舱溅落太平洋",
+          "Command module splashdown"
+        ]
+      ],
+      "note": "仅有历史事件，未接入航天器状态矢量。",
+      "noteEn": "Historical events only. No state vectors.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "count": 0
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "zh": "好奇号",
+      "source": "https://science.nasa.gov/mission/msl-curiosity/",
+      "events": [
+        [
+          "2011-11-26",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "2012-08-06",
+          "mars",
+          "着陆盖尔陨石坑",
+          "Gale crater landing"
+        ]
+      ],
+      "note": "仅有历史事件，未接入航天器状态矢量。",
+      "noteEn": "Historical events only. No state vectors.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "count": 0
+    },
+    {
+      "id": "perseverance",
+      "name": "Perseverance",
+      "zh": "毅力号",
+      "source": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "events": [
+        [
+          "2020-07-30",
+          "earth",
+          "发射",
+          "Launch"
+        ],
+        [
+          "2021-02-18",
+          "mars",
+          "着陆杰泽罗陨石坑",
+          "Jezero crater landing"
+        ]
+      ],
+      "note": "仅有历史事件，未接入航天器状态矢量。",
+      "noteEn": "Historical events only. No state vectors.",
+      "forecastSince": null,
+      "additionalSources": [],
+      "count": 0
+    }
+  ],
+  "horizons": {
+    "missionsSha256": "a92b204023b2084a10430e648bb19ad26ae9162a619a7415b129fd1008490313",
+    "metrics": {
+      "voyager1": {
+        "target": "Target body name: Voyager 1 (spacecraft) (-31)    {source: Voyager_1_ST+refit2022_m}",
+        "apiVersion": "1.2",
+        "revision": "Aug 19, 2022",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-31&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271977-09-06%27&STOP_TIME=%272026-12-12%27&STEP_SIZE=%2715+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "442b42486b872b8ae3bdcdf323452080b3138c7e037590bcd85d3d73e96d3dab",
+        "count": 1200,
+        "firstTDB": 2443392.5,
+        "lastTDB": 2461377.5,
+        "maxPositionRoundingKm": 0.0008191063123872206,
+        "maxVelocityRoundingKmS": 8.426926427705463e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.8355636116442168,
+          "maxKm": 2163135.9039832815
+        }
+      },
+      "voyager2": {
+        "target": "Target body name: Voyager 2 (spacecraft) (-32)    {source: Voyager_2_ST+refit2022_m}",
+        "apiVersion": "1.2",
+        "revision": "Aug 19, 2022",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-32&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271977-08-21%27&STOP_TIME=%272026-12-12%27&STEP_SIZE=%275+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "675d85e76697bf19496588ee307f930f21bd749dcca870ebf005df2c08f2741e",
+        "count": 3603,
+        "firstTDB": 2443376.5,
+        "lastTDB": 2461386.5,
+        "maxPositionRoundingKm": 0.0008213804832471146,
+        "maxVelocityRoundingKmS": 8.27968552797921e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.013839663619252969,
+          "maxKm": 1085903.8077751454
+        }
+      },
+      "cassini": {
+        "target": "Target body name: Cassini (spacecraft) (-82)      {source: cassini_merge}",
+        "apiVersion": "1.2",
+        "revision": "Sep 28, 2018",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-82&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271997-10-16%27&STOP_TIME=%272017-09-15+10%3A00%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "ca38d5708218541717c0ab55dd7e923e0fa59cab4de7c1e4175766bb4ad39cf6",
+        "count": 14549,
+        "firstTDB": 2450737.5,
+        "lastTDB": 2458011.5,
+        "maxPositionRoundingKm": 0.0008424983927625764,
+        "maxVelocityRoundingKmS": 8.369521095722598e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 5.069037489672731,
+          "maxKm": 344736.7964318939
+        }
+      },
+      "juno": {
+        "target": "Target body name: Juno (spacecraft) (-61)         {source: Juno_merged}",
+        "apiVersion": "1.2",
+        "revision": "Dec 08, 2026",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-61&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272011-08-06%27&STOP_TIME=%272025-05-01%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "e0b907bfa3be0f60331caf638e925fffbe4102d4e9c051dcc6b2d8fe45eb2115",
+        "count": 10035,
+        "firstTDB": 2455779.5,
+        "lastTDB": 2460796.5,
+        "maxPositionRoundingKm": 0.0008521713970155246,
+        "maxVelocityRoundingKmS": 8.528332842609889e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.36923807327837915,
+          "maxKm": 570805.3779122469
+        }
+      },
+      "newhorizons": {
+        "target": "Target body name: New Horizons (spacecraft) (-98) {source: NH_merged}",
+        "apiVersion": "1.2",
+        "revision": "Sep 01, 2026",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-98&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272006-01-20%27&STOP_TIME=%272025-01-01%27&STEP_SIZE=%275+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "b4e3eae6eb394bea892fc2c18c42db3aaf67e941cbc85e49620b26d1626f40cf",
+        "count": 1385,
+        "firstTDB": 2453755.5,
+        "lastTDB": 2460675.5,
+        "maxPositionRoundingKm": 0.0008426532606169274,
+        "maxVelocityRoundingKmS": 8.190546820547065e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.022781802550007595,
+          "maxKm": 311708.3490393732
+        }
+      },
+      "parker": {
+        "target": "Target body name: Parker Solar Probe (spacecraft) (-96) {source: psp_merged}",
+        "apiVersion": "1.2",
+        "revision": "Dec 11, 2026",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-96&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272018-08-13%27&STOP_TIME=%272025-06-20%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "7723a914e1f9077faae7239db38d95d6824256c999ddf7875f14658d79a5ae39",
+        "count": 5007,
+        "firstTDB": 2458343.5,
+        "lastTDB": 2460846.5,
+        "maxPositionRoundingKm": 0.0008461006803027022,
+        "maxVelocityRoundingKmS": 8.107428928779646e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 1.0597573983304989,
+          "maxKm": 330327.0562963593
+        }
+      },
+      "pioneer10": {
+        "target": "Target body name: Pioneer 10 (spacecraft) (-23)   {source: pioneer_10_merged}",
+        "apiVersion": "1.2",
+        "revision": "Jul 27, 2005",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-23&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271972-03-04%27&STOP_TIME=%272003-01-24%27&STEP_SIZE=%2710+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "6ffed4ad5d812b5708b28c05f21df9ad2d229257539213fca2c6dcf554fab821",
+        "count": 1129,
+        "firstTDB": 2441380.5,
+        "lastTDB": 2452660.5,
+        "maxPositionRoundingKm": 0.0008100959609635636,
+        "maxVelocityRoundingKmS": 8.335977425426472e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.1891873139647094,
+          "maxKm": 7021791.716239134
+        }
+      },
+      "pioneer11": {
+        "target": "Target body name: Pioneer 11 (spacecraft) (-24)   {source: pioneer_11_merged}",
+        "apiVersion": "1.2",
+        "revision": "Jun 15, 2007",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-24&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271973-04-07%27&STOP_TIME=%271995-09-30%27&STEP_SIZE=%277+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "dd542cb3771e2f293d24c423ce9befa9bd9d7b9c6f7ba47edd2c573ce3ad5119",
+        "count": 1174,
+        "firstTDB": 2441779.5,
+        "lastTDB": 2449990.5,
+        "maxPositionRoundingKm": 0.0007987013170073287,
+        "maxVelocityRoundingKmS": 8.028899813902782e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.0825116496694707,
+          "maxKm": 2495135.242162719
+        }
+      },
+      "webb": {
+        "target": "Target body name: James Webb Space Telescope (spacecraft) (-170) {source: JWST_merged}",
+        "apiVersion": "1.2",
+        "revision": "Dec 08, 2026",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-170&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272021-12-26%27&STOP_TIME=%272025-06-20%27&STEP_SIZE=%272+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "551445bfdd6825f2fd7d6ff4c2e6ed7a7b63ae358dd0a5680177ff42edadc21a",
+        "count": 637,
+        "firstTDB": 2459574.5,
+        "lastTDB": 2460846.5,
+        "maxPositionRoundingKm": 0.0008110070381033152,
+        "maxVelocityRoundingKmS": 7.894765216430224e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 8.987261672153286,
+          "maxKm": 15118.669569614807
+        }
+      },
+      "iss": {
+        "target": "Target body name: International Space Station (spacecraft) (-125544) {source: iss}",
+        "apiVersion": "1.2",
+        "revision": "Dec 12, 2026",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-125544&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272024-01-01%27&STOP_TIME=%272024-01-02%27&STEP_SIZE=%273+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "608f2b4f1dc8899d71b9fad0b3ab9bb80b62163a73e99c8b2a5d8d5cc0ce38ea",
+        "count": 481,
+        "firstTDB": 2460310.5,
+        "lastTDB": 2460311.5,
+        "maxPositionRoundingKm": 0.0008483656534985361,
+        "maxVelocityRoundingKmS": 8.112900505924544e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.4788245491657293,
+          "maxKm": 0.4849094832355277
+        }
+      },
+      "hubble": {
+        "target": "Target body name: Hubble Space Telescope (spacecraft) (-48) {source: hst}",
+        "apiVersion": "1.2",
+        "revision": "Dec 12, 2026",
+        "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-48&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272024-01-01%27&STOP_TIME=%272024-01-02%27&STEP_SIZE=%273+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+        "rawSHA256": "66177d38032003cff3eadcb82cf74eb16baa155bd20e2b9d11f87b73d89713f9",
+        "count": 481,
+        "firstTDB": 2460310.5,
+        "lastTDB": 2460311.5,
+        "maxPositionRoundingKm": 0.0008548785789901424,
+        "maxVelocityRoundingKmS": 7.682209098905955e-8,
+        "leaveOneOutHermite": {
+          "medianKm": 0.4464324003312798,
+          "maxKm": 0.4490470693979955
+        }
+      }
+    }
+  },
+  "maps": [
+    {
+      "file": "earth.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Blue Marble based composite. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "4096 × 2048",
+      "original": "8192 × 4096",
+      "version": "Undated release • 8k_earth_daymap",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 89, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "9088b42f95a27213623c737cea987d7a315bc14de526f812634208d58185d884",
+      "sourceSha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc",
+      "bytes": 925360
+    },
+    {
+      "file": "clouds.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Grayscale cloud mask. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "8192 × 4096",
+      "version": "Undated release • 8k_earth_clouds",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 83, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "54dac8d57d21d5fdabb8409a12954752bea58d2b67b490c6bf53b9e597da0f7f",
+      "sourceSha256": "c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5",
+      "bytes": 589499
+    },
+    {
+      "file": "night.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_earth_nightmap.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Night light composite. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_earth_nightmap",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 91, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "5129236b115cb4161e7393a244538bd3cddb3861490bafa392a6032542f9b70f",
+      "sourceSha256": "c16fd1bc096ab91a5c5265c6ff9847c43f489f2e2ee790ccdbcbd03251cf3a5a",
+      "bytes": 179490
+    },
+    {
+      "file": "sun.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_sun.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Illustrative solar surface. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_sun",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 87, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "eafd87851de97e7d157617fdb49db28f10c6de3a789091f1b1761f5491c76819",
+      "sourceSha256": "ff0f076ba65e03b5ab518451bc96699325be38e3ccbdd5869ee1c00f3a0c8816",
+      "bytes": 387739
+    },
+    {
+      "file": "mercury.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Rocky surface. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_mercury",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 86, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "972d23ab4f0a39f8a82c7b61403f10a2437ea63bceff9e39c232fb0ab4dbf59e",
+      "sourceSha256": "5a5c80607f643496bac9a631e71957def35ed788895f18b678ac849c2b38e48a",
+      "bytes": 536315
+    },
+    {
+      "file": "venus.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Cloud deck. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_venus_atmosphere",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 90, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "27b3990756bcbea4de4e817203348eeebd8cc22f2061abfeb9c26dd4fadb1349",
+      "sourceSha256": "225012ad4911730605c4e189ca2a3bf674fce50cc48aab4102b936b47d6991ac",
+      "bytes": 182291
+    },
+    {
+      "file": "venus_surface.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_venus_surface.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Illustrative hidden surface, not optical imagery. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_venus_surface",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 86, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "98d9b5f7a7f0b2310090beabd5a856269522b778601f486165f65215e3f2beac",
+      "sourceSha256": "dbe5db1c794a8ab4cbf7dd6bf193540c400fc833ce1e6cc399318aa68026278b",
+      "bytes": 454802
+    },
+    {
+      "file": "mars.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/8k_mars.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Rocky surface. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "4096 × 2048",
+      "original": "8192 × 4096",
+      "version": "Undated release • 8k_mars",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 85, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "b49bf0894df1ca6af3ee72e690c1165f7569169b1fda62b58199fb39eb8309b0",
+      "sourceSha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee",
+      "bytes": 1251790
+    },
+    {
+      "file": "jupiter.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/8k_jupiter.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Cloud bands. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "4096 × 2048",
+      "original": "4096 × 2048",
+      "version": "Undated release • 8k_jupiter",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 90, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "cbfe84a8ae4861008cf35ae193aeb444765a5dad343bdf7209c9f1b91e89e419",
+      "sourceSha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085",
+      "bytes": 1109970
+    },
+    {
+      "file": "saturn.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Cloud deck. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_saturn",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 92, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "38905791703f454d74dfa6b8d837f45356b08b91e6d3b5e9b0473512f72c95d2",
+      "sourceSha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+      "bytes": 166909
+    },
+    {
+      "file": "ring.png",
+      "url": "https://www.solarsystemscope.com/textures/download/8k_saturn_ring_alpha.png",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Ring profile. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "4096 × 8",
+      "original": "8192 × 500",
+      "version": "Undated release • 8k_saturn_ring_alpha",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "RGBA strip downsampled, radial texture from inner to outer, illustrative opacity.",
+      "sha256": "cf2f80250baeefcbfcb43538f6792e653776a119eeca3a24b1609720b877da38",
+      "sourceSha256": "f1f826933c9ff87d64ecf0518d6256b8ed990b003722794f67e96e3d2b876ae4",
+      "bytes": 13765
+    },
+    {
+      "file": "uranus.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Cloud deck. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_uranus",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 92, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "d9f62ead76c2f51bbf854fbadd4ac2105b6ad6232d320cdc89994f20c604937d",
+      "sourceSha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+      "bytes": 45265
+    },
+    {
+      "file": "neptune.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "credit": "Solar System Scope / INOVE",
+      "type": "Cloud deck. Artist enhanced map, may include fictional fill. Not an original NASA observation.",
+      "resolution": "2048 × 1024",
+      "original": "2048 × 1024",
+      "version": "Undated release • 2k_neptune",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "Web JPEG quality 92, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "64957ff2c3e111650ed56ed87c4938fc75f19b7eaafbf1b131557999c0114c84",
+      "sourceSha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+      "bytes": 110501
+    },
+    {
+      "file": "moon.jpg",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_16bit_srgb_4k.tif",
+      "source": "https://svs.gsfc.nasa.gov/4720/",
+      "credit": "NASA's Scientific Visualization Studio / Ernie Wright, LRO",
+      "type": "LRO WAC color mosaic, white balance adjusted, inpainted polar gaps",
+      "resolution": "4096 × 2048",
+      "original": "4096 × 2048",
+      "version": "SVS 4720 • LROC 2025",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "159d65bfc2d886c06ac63c32d7a3d25783b1e67b355d7e1225df587ca91962d5",
+      "sourceSha256": "9731fa8af425b6c2f88f277ecca82bf8c603f3743894f64ed7b25c5bfefa22ff",
+      "bytes": 1403279
+    },
+    {
+      "file": "moon_dem.png",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/ldem_4_uint.tif",
+      "source": "https://svs.gsfc.nasa.gov/4720/",
+      "credit": "NASA's Scientific Visualization Studio / Ernie Wright, LRO",
+      "type": "LRO LOLA gridded laser altimetry",
+      "resolution": "1440 × 720",
+      "original": "1440 × 720",
+      "version": "SVS 4720 • LOLA 2019",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "4 px/deg, central meridian 0°, east right, north up. Height relative to 1737.4 km sphere = 125 × (R8 − 80) metres. Rounding ≤62.5 m in addition to original DEM errors. Interpolated gaps possible.",
+      "sha256": "b7aa1c6cf1450fa7f3c7066d01f1d29a76921c14b8841f9ac7b0ea56a9c99b88",
+      "sourceSha256": "e6668bec27fc9b8fbb02d198c7ddfb08eedeeb790167b494f95e6b34201da05e",
+      "bytes": 412478
+    },
+    {
+      "file": "mars_dem.png",
+      "url": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/megt90n000cb.img",
+      "source": "https://pds-geosciences.wustl.edu/missions/mgs/megdr.html",
+      "credit": "NASA PDS / MGS MOLA Team, David E. Smith, GSFC",
+      "type": "Laser altimetry, median topography with interpolation",
+      "resolution": "1440 × 720",
+      "original": "1440 × 720",
+      "version": "MEGT90N000CB V2.0 • 2003-04-03",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "4 px/deg, central meridian 0°, east right, north up. Height relative to GMM3 areoid = 125 × (R8 − 80) metres. Rounding ≤62.5 m in addition to original DEM errors. Interpolated gaps possible.",
+      "sha256": "ab37e4e6365ffad42bc435d92ef5e6cf1e89e7492d36b04e7944e0d90540feda",
+      "sourceSha256": "25f16fb7aaf857898dcf98bc4f841341a24f8b9f7e98453ca083bc45d897ca2c",
+      "bytes": 263869
+    },
+    {
+      "file": "stars.jpg",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/starmap_2020_4k.exr",
+      "source": "https://svs.gsfc.nasa.gov/4851/",
+      "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio • Ernie Wright • Gaia DR2: ESA/Gaia/DPAC",
+      "type": "Hipparcos-2, Tycho-2 and Gaia DR2 stellar catalog reconstruction",
+      "resolution": "4096 × 2048",
+      "original": "4096 × 2048",
+      "version": "SVS 4851 Deep Star Maps 2020",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Linear EXR to display JPEG, gamma 2.2. ICRF/J2000, north up, RA increases left, centre 0 h. Not photometric.",
+      "sha256": "95a19163a67c8ec8c9068c9d61bf0ba4c0c302ccf316ca5bba4cc85d0f28b5aa",
+      "sourceSha256": "69b841cd048c2ef35543eb1c5819b322530e78aa4b0cab97ec1de3ef56a4ddcd",
+      "bytes": 896203
+    },
+    {
+      "file": "dione.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18434/PIA18434.jpg",
+      "source": "https://science.nasa.gov/resource/color-map-of-dione-2014/",
+      "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute • Paul Schenk",
+      "type": "Cassini global mosaic with enhanced color including UV and IR",
+      "resolution": "1024 × 512",
+      "original": "14134 × 7067",
+      "version": "PIA18434 • 2014",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 82, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "e5062363a7582d28dc1d059a8414efd7a69164ad57f8b80bf04a9e3ad9a714a3",
+      "sourceSha256": "5e885d0e3bac1e1ee36934063d5c9cdf609dc10ad44677cba31bc9e703b674ff",
+      "bytes": 141009
+    },
+    {
+      "file": "enceladus.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18435/PIA18435.jpg",
+      "source": "https://science.nasa.gov/resource/color-map-of-enceladus-2014/",
+      "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute • Paul Schenk",
+      "type": "Cassini global mosaic with enhanced color including UV and IR",
+      "resolution": "1536 × 768",
+      "original": "15960 × 7980",
+      "version": "PIA18435 • 2014",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 82, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "e45ea44423529f1244448d0ec79af7d33033ff5ba07f835531f44aaf1eafbef1",
+      "sourceSha256": "5b60d0161efd659f6d95281559ad4b30826fd02ee72944dbb3f8b7679f65ed4d",
+      "bytes": 383699
+    },
+    {
+      "file": "iapetus.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18436/PIA18436.jpg",
+      "source": "https://science.nasa.gov/resource/color-maps-of-iapetus-2014/",
+      "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute • Paul Schenk",
+      "type": "Cassini global mosaic with enhanced color including UV and IR",
+      "resolution": "1024 × 512",
+      "original": "11741 × 5871",
+      "version": "PIA18436 • 2014",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 82, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "1b2243d0b4e61827b9e512d980b8f51af1f8eff23aaadd3b844512f26bcd9740",
+      "sourceSha256": "6e0e1d17a50343d9176912d047392c4f7cd67c48bdb30789918a4ff24d9f683b",
+      "bytes": 105578
+    },
+    {
+      "file": "mimas.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18437/PIA18437.jpg",
+      "source": "https://science.nasa.gov/resource/color-map-of-mimas-2014/",
+      "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute • Paul Schenk",
+      "type": "Cassini global mosaic with enhanced color including UV and IR",
+      "resolution": "1024 × 512",
+      "original": "6356 × 3178",
+      "version": "PIA18437 • 2014",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 82, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "48b43bd6b26d67f578d10019cd4a2b03cf5623e54859534b174e3dcb04879e12",
+      "sourceSha256": "303d5653875d507e8859a26d0afdedd0173c7d4e691f27c3266ca63d1aa4f97f",
+      "bytes": 147195
+    },
+    {
+      "file": "rhea.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18438/PIA18438.jpg",
+      "source": "https://science.nasa.gov/resource/color-map-of-rhea-2014/",
+      "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute • Paul Schenk",
+      "type": "Cassini global mosaic with enhanced color including UV and IR",
+      "resolution": "1024 × 512",
+      "original": "12015 × 6008",
+      "version": "PIA18438 • 2014",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 82, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "5e95c6e8db0b3b9848923eff631ed6004140ceab25f87af25fc5f3cfe75d25c3",
+      "sourceSha256": "4a3f4c5cca6ec558a6dcd664ee818dd700df527fc07fe623d1c56d4e2ae81bc4",
+      "bytes": 170726
+    },
+    {
+      "file": "tethys.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18439/PIA18439.jpg",
+      "source": "https://science.nasa.gov/resource/color-maps-of-tethys-2014/",
+      "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute • Paul Schenk",
+      "type": "Cassini global mosaic with enhanced color including UV and IR",
+      "resolution": "1024 × 512",
+      "original": "13467 × 6734",
+      "version": "PIA18439 • 2014",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 82, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "279ce0927c4936fd4751d4e8d31813d81a6957e75d94c7d027758d6b947319b9",
+      "sourceSha256": "aa3c249de2432699157638dae11c6f5c5e22c3dda94dd803af8666269f1a3da4",
+      "bytes": 172670
+    },
+    {
+      "file": "pluto.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/l/pluto_color_mapmosaic.jpg",
+      "source": "https://science.nasa.gov/resource/pluto-global-color-map/",
+      "credit": "NASA/JHUAPL/SwRI",
+      "type": "New Horizons Ralph/MVIC flyby mosaic. Black south polar region = missing data.",
+      "resolution": "2048 × 1024",
+      "original": "5926 × 2963",
+      "version": "July 2015 • release 2017-01-20",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 89, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "83f44e017d633018f4ce480c72132594c03417c144c2f4852df343bd03afbf24",
+      "sourceSha256": "d63da5ee9eab8d0b98ebef3c0cdc3a92676d7c9b247b2383294fb5da5c67a71a",
+      "bytes": 313348
+    },
+    {
+      "file": "titan.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22770/PIA22770.jpg",
+      "source": "https://science.nasa.gov/resource/titan-mosaic-the-surface-under-the-haze/",
+      "credit": "NASA/JPL-Caltech/Univ. Arizona",
+      "type": "Cassini ISS near-IR surface mosaic at 938 nm, grayscale beneath haze.",
+      "resolution": "1536 × 768",
+      "original": "5760 × 2880",
+      "version": "PIA22770 • 2018",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 87, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "ffd5bc84dbffeafdc4b594fe5cd819e7f1f45a9909683cfe46ab2885c66f6854",
+      "sourceSha256": "fb0bede43c59e34f313ba0306808ef60b10d2793673cf199c277a2f03432f07c",
+      "bytes": 152221
+    },
+    {
+      "file": "charon.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19866/PIA19866.jpg",
+      "source": "https://science.nasa.gov/photojournal/global-map-of-plutos-moon-charon/",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "type": "New Horizons LORRI flyby mosaic, variable resolution, black south polar region = missing data.",
+      "resolution": "1536 × 768",
+      "original": "9520 × 4760",
+      "version": "PIA19866 • 2015",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 88, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "d830ca827da2e0fb886fac7c4a2696578bb9616346cbd4b8bb1cfe3b86489626",
+      "sourceSha256": "542f6f76ece2dca82eb0ff5911875e6ed2f239d170dc9b8278e6c1b415437d29",
+      "bytes": 102043
+    },
+    {
+      "file": "bennu.jpg",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005069/Bennu_global_FB34_FB56_ShapeV28_GndControl_MinnaertPhase30_PAN_8bit_print.jpg",
+      "source": "https://svs.gsfc.nasa.gov/5069/",
+      "credit": "NASA's Scientific Visualization Studio • NASA/University of Arizona/CSA/York University/MDA",
+      "type": "OSIRIS-REx OCAMS PolyCam global panchromatic mosaic, reduced preview. Not a shape model.",
+      "resolution": "1024 × 512",
+      "original": "1024 × 512",
+      "version": "SVS 5069 • ShapeV28 PAN v1 • 2019 imaging",
+      "license": "NASA media guidelines • educational use with credits • no endorsement • third party rights reserved",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "processing": "Web JPEG quality 88, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "33a5d67c9be8b6723c983f7c28a6d4821013a42ffcf83e5f0822056ba3c4fb82",
+      "sourceSha256": "b321bf5a95d5ec2f48781a58a6f151fd2ea88293a8df14ccd983dd36bd666280",
+      "bytes": 223516
+    },
+    {
+      "file": "phobos.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/mar1kuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/mars.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Viking mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • mar1kuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "ff880851fcfa71276d25468147f8b0775fcceda1b1bef765487638b49bec61eb",
+      "sourceSha256": "860a161436bc7b0a5e1e026715b38b426ab98a1e52709c4ccb5e5e9982353686",
+      "bytes": 102655
+    },
+    {
+      "file": "deimos.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/mar2kuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/mars.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Viking mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • mar2kuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "7cd06b2355980f4c36e2dd81a7ae4329129674389c4182524e8829e692cc8c05",
+      "sourceSha256": "b95417bf476fd94d91f622d994c7ef072bafe8b0daf76cf41324722959c1cf1f",
+      "bytes": 55320
+    },
+    {
+      "file": "io.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/jup1vss2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/jupiter.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS • David Seal",
+      "type": "Voyager and Galileo color mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • jup1vss2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "809eac534479ab2c8d5adab5ca64bfe92ae8c490496b67860194fddc7a429fa4",
+      "sourceSha256": "bfee652c9846e2aed4b050bc898ba95ba4864b631bb50737fbc8cd12a73ef8a5",
+      "bytes": 85986
+    },
+    {
+      "file": "europa.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/jup2vss2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/jupiter.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • jup2vss2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "955b18f70d8a264a5aeb5881c069fee094e93dd33d0160c37fda204463c137b6",
+      "sourceSha256": "e91274a5ed606eb046598e2d297cffcbdb10f58595ce742e437a39c3d9eed559",
+      "bytes": 95665
+    },
+    {
+      "file": "ganymede.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/jup3vss2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/jupiter.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • jup3vss2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "f8adcb7fbf96879f983c636a9ae1861f2208f140f0258f2f62d85aa97b5a0f3e",
+      "sourceSha256": "97a02ed72dc0b377e17ddd50b72ea348c05fc670d27327e754d1910ad9cda142",
+      "bytes": 128614
+    },
+    {
+      "file": "callisto.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/jup4vss2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/jupiter.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • jup4vss2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "c517b06c6588bd3ba25c849d6867ac6a8cd71f90e5c5bd795cc624a5a1a26acb",
+      "sourceSha256": "32c9e290f3326ac63eb597ead6858f0bdf86cbfaaafe4d57d763db02f58b774b",
+      "bytes": 144365
+    },
+    {
+      "file": "ariel.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/ura1vuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/uranus.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • ura1vuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "1589047aac17455269c541b1fe01071a5ca5257eebab43235367428e7c072948",
+      "sourceSha256": "c0062ef9b87921ad6ae7f52e79802857955f9d981177441812b860b8ea3b3820",
+      "bytes": 35468
+    },
+    {
+      "file": "umbriel.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/ura2vuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/uranus.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • ura2vuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "23c521b02ce656b907bc2692009a5ba9b0a807dbe5deee64825978790168185e",
+      "sourceSha256": "b9818d0ae7cccc69801f86eae99ddaf8736ced39f2a875d0e36ddac9e7588de3",
+      "bytes": 26225
+    },
+    {
+      "file": "titania.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/ura3vuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/uranus.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • ura3vuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "5d21a94888db676b566b698f41c9674f2bfa49e9d55259a6ba6cb2f358ef0761",
+      "sourceSha256": "7a99a4a12ecbf765ed3dc55d07fe62b795236d2a01bbd1171b4143cc9f8f922a",
+      "bytes": 43655
+    },
+    {
+      "file": "oberon.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/ura4vuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/uranus.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • ura4vuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "0e038b8311be15d0959a37f6516f064fd1240ebd96b28eb887456a03cb94f653",
+      "sourceSha256": "0d609cc834478c95be1078dff8527634b66bf58afaad8ea59a6c2d8bce64a4d0",
+      "bytes": 35975
+    },
+    {
+      "file": "miranda.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/ura5vuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/uranus.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • ura5vuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "5d6a31cff6531cc87ea7092220dd84e048476e75896fb52cfedce8cb819ac8fb",
+      "sourceSha256": "3b0e3fdd7233511be7bb55537ce00641223a9f611ecd5b364bbac87de03ffb03",
+      "bytes": 50422
+    },
+    {
+      "file": "triton.jpg",
+      "url": "https://maps.jpl.nasa.gov/tmaps/pix/nep1vuu2.tif",
+      "source": "https://maps.jpl.nasa.gov/tmaps/neptune.html",
+      "credit": "Courtesy NASA/JPL-Caltech, USGS",
+      "type": "Voyager mosaic, for visualization only. Blank regions indicate missing coverage.",
+      "resolution": "1024 × 512",
+      "original": "1440 × 720",
+      "version": "JPL Solar System Simulator • nep1vuu2.tif",
+      "license": "JPL Image Use Policy • credit required • no endorsement",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "processing": "Web JPEG quality 84, resized as needed, 8 bit per channel. Static visualization only.",
+      "sha256": "8235121a97d0499d2d6266609862391b12d4b4e1e03c304dff050226a9f2e73d",
+      "sourceSha256": "6f2cf36ec943c964c9e7a98301c4e282503298bb260202a2c0681ff171887fdc",
+      "bytes": 29806
+    }
+  ],
+  "survey": {
+    "node": "v24.24.0",
+    "profiles": {
+      "moon": {
+        "startKm": -1.9379999999999988,
+        "minKm": -2.25,
+        "maxKm": -1.7025000000000006,
+        "samples": 201
+      },
+      "mars": {
+        "startKm": 19.785000000000036,
+        "minKm": -2.125,
+        "maxKm": 19.785000000000036,
+        "samples": 201
+      }
+    },
+    "medianMs": {
+      "moon480": 13.79,
+      "moon960": 43.245,
+      "mars480": 12.464,
+      "mars960": 48.09
+    },
+    "saturn": {
+      "fixed": {
+        "x": 423,
+        "y": 256,
+        "medianMs": 6.373
+      },
+      "adaptive": {
+        "x": 399,
+        "y": 242,
+        "medianMs": 5.867
+      },
+      "previous": {
+        "x": 423,
+        "y": 256,
+        "medianMs": 7.044
+      }
+    },
+    "earth": {
+      "fixed": {
+        "x": 382,
+        "y": 382,
+        "medianMs": 18.637
+      },
+      "adaptive": {
+        "x": 310,
+        "y": 310,
+        "medianMs": 12.585
+      },
+      "previous": {
+        "x": 382,
+        "y": 382,
+        "medianMs": 18.517
+      }
+    }
+  },
+  "navigation": {
+    "maxCenterPx": 1.2710574864626038e-13,
+    "maxAxis": 9.43689570931383e-16,
+    "frames": 605,
+    "points": 13050,
+    "maxDeviation": 3.475552247640057e-14,
+    "maxProjectionPx": 4.099037227506403e-13
+  },
+  "performance": {
+    "node": "v24.24.0",
+    "bodies": 42,
+    "pointsEach": 289,
+    "maxDifferenceKm": 0.000022543349154921973,
+    "scalarMs": 24.461775999999986,
+    "basisMs": 0.7011459999998806,
+    "ratio": 34.88827719191745,
+    "checksum": 259239224506.27332
+  },
+  "validation": {
+    "node": "v24.24.0",
+    "epochUTC": "2026-12-12T17:26:21.000Z",
+    "statesChecked": 215,
+    "maxFrameTranslation_km": 0.000002132480599880018,
+    "maxTimeRoundTrip_ms": 0,
+    "AU_c_s": 499.0047838361564,
+    "oneWay_s": 536.493622953657,
+    "lightTimeResidual_s": 0,
+    "samples": 39681,
+    "maxHermiteNode_km": 9.313225746154785e-10,
+    "twoBodySteps": 36526,
+    "twoBodyAndImpact_ms": 126.49512200000001,
+    "maxRelativeEnergy": 2.193670619903844e-12,
+    "finalRelativeAngularMomentum": 3.100028510943602e-14,
+    "poincare": 9,
+    "impactStop_d": 15.839999999999751,
+    "Hohmann_d": 258.8705286359296,
+    "Hohmann_dv_kms": 5.593821394015986,
+    "mercury_arcsec_century": 42.980577405061155,
+    "shortLambert_m": 0.0036985406009093103,
+    "longLambert_m": 0.004430470717527375,
+    "quarterLambert_m": 0.0010090986440595055,
+    "cameraViews": 8,
+    "rasterizedBodies": 43,
+    "stars": 5044,
+    "earth100k_ms": 55.65294299999994
+  },
+  "files": {
+    "app.js": {
+      "bytes": 27378,
+      "sha256": "fadf26c880430e379c90ae4b43bd75cae350aa63ef300e9dfc1c9606eb9383f3"
+    },
+    "astro.js": {
+      "bytes": 8278,
+      "sha256": "df8d5037e2223dc0b0f83a779d74a9891b25452bd4539683612e6d8cad6dc933"
+    },
+    "atlas.js": {
+      "bytes": 9008,
+      "sha256": "093d7c8c02ef9430e39be6b57e77f4fb9d4eeeeda6da66542414e8c522dc8e7c"
+    },
+    "catalog.json": {
+      "bytes": 13841,
+      "sha256": "dc76c684ff00451df9b3f1f907f1ceae2a74012eb307e20f8a8ef044ce2d38af"
+    },
+    "decode.js": {
+      "bytes": 640,
+      "sha256": "72feaaf54cfe4d9bd0582eb4db03836c1166613833ca3432ca024ad687ae0238"
+    },
+    "ephem/de440s_0.bin": {
+      "bytes": 2897550,
+      "sha256": "4becf117af25e103f3c64c454718065d50940271392e14977759dce45570a5a9"
+    },
+    "ephem/de440s_1.bin": {
+      "bytes": 3174975,
+      "sha256": "ae105eba72b16b974c15fbe5011eec5741523642063fa8673971fd7278f08988"
+    },
+    "ephem/de440s_2.bin": {
+      "bytes": 3288000,
+      "sha256": "cd677766ec1f65d4bac2c73e1698e8ebab962719b7d96e817ebfe0ff27956149"
+    },
+    "ephem/ephem.js": {
+      "bytes": 3078,
+      "sha256": "037c1c405396870720ad27f495cb261339a701493c5688b9e18d369827132e66"
+    },
+    "ephem/index.js": {
+      "bytes": 3326,
+      "sha256": "1ed76fdc7503d99a6d6f7cc85539760da3fe432d97dc2f330f43becf7e886cf3"
+    },
+    "ephem/moons.bin": {
+      "bytes": 2742480,
+      "sha256": "e8e1f90c33b8e287aba398bfd7e13260aad338da580e3ccf2e9e1537add8cc39"
+    },
+    "ephem/moons.js": {
+      "bytes": 10203,
+      "sha256": "a97d608eb7af9c394c4f27d275765877b51dcf9d0b1136f0c9b6bdc7cb5347c5"
+    },
+    "ephem/sat.js": {
+      "bytes": 1749,
+      "sha256": "0ed7efe3ea150c27382bce7582efc14f10d5c8b090055edc1b8ca64375c20872"
+    },
+    "field.js": {
+      "bytes": 1764,
+      "sha256": "aa609d267911dc57f41f801f0d137cdf57e534a868f22ac91fbf505ecc9c5510"
+    },
+    "gpu.js": {
+      "bytes": 5963,
+      "sha256": "fc2d5a84dee32750fbd9505db2d5cf36b0f06e918995a2ca680327d800c13455"
+    },
+    "index.html": {
+      "bytes": 922,
+      "sha256": "a160460423949014d3d936ec0a93560e07fee8fcafadad0cef97cdaf0b9c5785"
+    },
+    "instruments.js": {
+      "bytes": 16684,
+      "sha256": "25c4957e0aa991e15cb48a41431351ccad5eea017596d06fb71962092ef1d52c"
+    },
+    "lab.js": {
+      "bytes": 12142,
+      "sha256": "8f1f6fe9c1b76e8756d7b568c7a13f7e4b9ef9063fc95eef2655d624072196a6"
+    },
+    "lib/Manrope_400Regular.ttf": {
+      "bytes": 98004,
+      "sha256": "b5e3105945aac85a820133ec66b516a4514e6fb242b31f2696b15adf43683d46"
+    },
+    "lib/Manrope_700Bold.ttf": {
+      "bytes": 97996,
+      "sha256": "42f1d9457585365aff770da0605923d5adceb8a390761c031a60ae076e93b0db"
+    },
+    "lib/OFL.txt": {
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    "lib/fonts/KaTeX_AMS-Regular.woff2": {
+      "bytes": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    "lib/fonts/KaTeX_Caligraphic-Bold.woff2": {
+      "bytes": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    "lib/fonts/KaTeX_Caligraphic-Regular.woff2": {
+      "bytes": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    "lib/fonts/KaTeX_Fraktur-Bold.woff2": {
+      "bytes": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    "lib/fonts/KaTeX_Fraktur-Regular.woff2": {
+      "bytes": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    "lib/fonts/KaTeX_Main-Bold.woff2": {
+      "bytes": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    "lib/fonts/KaTeX_Main-BoldItalic.woff2": {
+      "bytes": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    "lib/fonts/KaTeX_Main-Italic.woff2": {
+      "bytes": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    "lib/fonts/KaTeX_Main-Regular.woff2": {
+      "bytes": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    "lib/fonts/KaTeX_Math-BoldItalic.woff2": {
+      "bytes": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    "lib/fonts/KaTeX_Math-Italic.woff2": {
+      "bytes": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    "lib/fonts/KaTeX_SansSerif-Bold.woff2": {
+      "bytes": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    "lib/fonts/KaTeX_SansSerif-Italic.woff2": {
+      "bytes": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    "lib/fonts/KaTeX_SansSerif-Regular.woff2": {
+      "bytes": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    "lib/fonts/KaTeX_Script-Regular.woff2": {
+      "bytes": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    "lib/fonts/KaTeX_Size1-Regular.woff2": {
+      "bytes": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    "lib/fonts/KaTeX_Size2-Regular.woff2": {
+      "bytes": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    "lib/fonts/KaTeX_Size3-Regular.woff2": {
+      "bytes": 3624,
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995"
+    },
+    "lib/fonts/KaTeX_Size4-Regular.woff2": {
+      "bytes": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    "lib/fonts/KaTeX_Typewriter-Regular.woff2": {
+      "bytes": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    "lib/icons.js": {
+      "bytes": 16259,
+      "sha256": "4a36af0530504ab8b942116a805cf40072195a5c433454185244f2981c3db9a5"
+    },
+    "lib/katex.min.css": {
+      "bytes": 23352,
+      "sha256": "19095127357ed6d29fe0a63a6b000c913a89f7f1963b765dd3715e97c9852e75"
+    },
+    "lib/katex.min.js": {
+      "bytes": 276701,
+      "sha256": "e8d885505949f3a5f4abdd5dd0d53696bd1371ad26ffbf4f310dcd77c8cdae89"
+    },
+    "lib/katex.txt": {
+      "bytes": 1107,
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    },
+    "lib/lucide.txt": {
+      "bytes": 880,
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+    },
+    "lib/stars.txt": {
+      "bytes": 1480,
+      "sha256": "a8c79239001ad4bea243d1796b85084e1fc39309c5c5a663930a1b46320254c6"
+    },
+    "lib/three.core.min.js": {
+      "bytes": 370199,
+      "sha256": "5b48b9aeb135d530189b434a983ddf1d9483f67cf52f26adda8622a7bdd30708"
+    },
+    "lib/three.module.min.js": {
+      "bytes": 336654,
+      "sha256": "55a51b908c29dfe6b9589d4556dba6fb870a14a118646f155b96b0d33e3e2bea"
+    },
+    "lib/three.txt": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "logo.svg": {
+      "bytes": 351,
+      "sha256": "864b9b226a1c08baf598ed5abf4d8a43c33add8a33d64188bf2a34e29c126816"
+    },
+    "mapgpu.js": {
+      "bytes": 2271,
+      "sha256": "c4ded3470cad3b26e782ae4d457e1816ebe7b8f3f2c6ce72da8dca8d97b894f0"
+    },
+    "maps/ariel.jpg": {
+      "bytes": 35468,
+      "sha256": "1589047aac17455269c541b1fe01071a5ca5257eebab43235367428e7c072948"
+    },
+    "maps/bennu.jpg": {
+      "bytes": 223516,
+      "sha256": "33a5d67c9be8b6723c983f7c28a6d4821013a42ffcf83e5f0822056ba3c4fb82"
+    },
+    "maps/callisto.jpg": {
+      "bytes": 144365,
+      "sha256": "c517b06c6588bd3ba25c849d6867ac6a8cd71f90e5c5bd795cc624a5a1a26acb"
+    },
+    "maps/charon.jpg": {
+      "bytes": 102043,
+      "sha256": "d830ca827da2e0fb886fac7c4a2696578bb9616346cbd4b8bb1cfe3b86489626"
+    },
+    "maps/clouds.jpg": {
+      "bytes": 589499,
+      "sha256": "54dac8d57d21d5fdabb8409a12954752bea58d2b67b490c6bf53b9e597da0f7f"
+    },
+    "maps/credits.json": {
+      "bytes": 35494,
+      "sha256": "b6b36cac1d5b4f8d42793e93e6380d04145ea490fc742fb3bb5b77f0a373a42b"
+    },
+    "maps/deimos.jpg": {
+      "bytes": 55320,
+      "sha256": "7cd06b2355980f4c36e2dd81a7ae4329129674389c4182524e8829e692cc8c05"
+    },
+    "maps/dione.jpg": {
+      "bytes": 141009,
+      "sha256": "e5062363a7582d28dc1d059a8414efd7a69164ad57f8b80bf04a9e3ad9a714a3"
+    },
+    "maps/earth.jpg": {
+      "bytes": 925360,
+      "sha256": "9088b42f95a27213623c737cea987d7a315bc14de526f812634208d58185d884"
+    },
+    "maps/enceladus.jpg": {
+      "bytes": 383699,
+      "sha256": "e45ea44423529f1244448d0ec79af7d33033ff5ba07f835531f44aaf1eafbef1"
+    },
+    "maps/europa.jpg": {
+      "bytes": 95665,
+      "sha256": "955b18f70d8a264a5aeb5881c069fee094e93dd33d0160c37fda204463c137b6"
+    },
+    "maps/ganymede.jpg": {
+      "bytes": 128614,
+      "sha256": "f8adcb7fbf96879f983c636a9ae1861f2208f140f0258f2f62d85aa97b5a0f3e"
+    },
+    "maps/iapetus.jpg": {
+      "bytes": 105578,
+      "sha256": "1b2243d0b4e61827b9e512d980b8f51af1f8eff23aaadd3b844512f26bcd9740"
+    },
+    "maps/io.jpg": {
+      "bytes": 85986,
+      "sha256": "809eac534479ab2c8d5adab5ca64bfe92ae8c490496b67860194fddc7a429fa4"
+    },
+    "maps/jupiter.jpg": {
+      "bytes": 1109970,
+      "sha256": "cbfe84a8ae4861008cf35ae193aeb444765a5dad343bdf7209c9f1b91e89e419"
+    },
+    "maps/mars.jpg": {
+      "bytes": 1251790,
+      "sha256": "b49bf0894df1ca6af3ee72e690c1165f7569169b1fda62b58199fb39eb8309b0"
+    },
+    "maps/mars_dem.png": {
+      "bytes": 263869,
+      "sha256": "ab37e4e6365ffad42bc435d92ef5e6cf1e89e7492d36b04e7944e0d90540feda"
+    },
+    "maps/mercury.jpg": {
+      "bytes": 536315,
+      "sha256": "972d23ab4f0a39f8a82c7b61403f10a2437ea63bceff9e39c232fb0ab4dbf59e"
+    },
+    "maps/mimas.jpg": {
+      "bytes": 147195,
+      "sha256": "48b43bd6b26d67f578d10019cd4a2b03cf5623e54859534b174e3dcb04879e12"
+    },
+    "maps/miranda.jpg": {
+      "bytes": 50422,
+      "sha256": "5d6a31cff6531cc87ea7092220dd84e048476e75896fb52cfedce8cb819ac8fb"
+    },
+    "maps/moon.jpg": {
+      "bytes": 1403279,
+      "sha256": "159d65bfc2d886c06ac63c32d7a3d25783b1e67b355d7e1225df587ca91962d5"
+    },
+    "maps/moon_dem.png": {
+      "bytes": 412478,
+      "sha256": "b7aa1c6cf1450fa7f3c7066d01f1d29a76921c14b8841f9ac7b0ea56a9c99b88"
+    },
+    "maps/neptune.jpg": {
+      "bytes": 110501,
+      "sha256": "64957ff2c3e111650ed56ed87c4938fc75f19b7eaafbf1b131557999c0114c84"
+    },
+    "maps/night.jpg": {
+      "bytes": 179490,
+      "sha256": "5129236b115cb4161e7393a244538bd3cddb3861490bafa392a6032542f9b70f"
+    },
+    "maps/oberon.jpg": {
+      "bytes": 35975,
+      "sha256": "0e038b8311be15d0959a37f6516f064fd1240ebd96b28eb887456a03cb94f653"
+    },
+    "maps/phobos.jpg": {
+      "bytes": 102655,
+      "sha256": "ff880851fcfa71276d25468147f8b0775fcceda1b1bef765487638b49bec61eb"
+    },
+    "maps/pluto.jpg": {
+      "bytes": 313348,
+      "sha256": "83f44e017d633018f4ce480c72132594c03417c144c2f4852df343bd03afbf24"
+    },
+    "maps/rhea.jpg": {
+      "bytes": 170726,
+      "sha256": "5e95c6e8db0b3b9848923eff631ed6004140ceab25f87af25fc5f3cfe75d25c3"
+    },
+    "maps/ring.png": {
+      "bytes": 13765,
+      "sha256": "cf2f80250baeefcbfcb43538f6792e653776a119eeca3a24b1609720b877da38"
+    },
+    "maps/saturn.jpg": {
+      "bytes": 166909,
+      "sha256": "38905791703f454d74dfa6b8d837f45356b08b91e6d3b5e9b0473512f72c95d2"
+    },
+    "maps/stars.jpg": {
+      "bytes": 896203,
+      "sha256": "95a19163a67c8ec8c9068c9d61bf0ba4c0c302ccf316ca5bba4cc85d0f28b5aa"
+    },
+    "maps/sun.jpg": {
+      "bytes": 387739,
+      "sha256": "eafd87851de97e7d157617fdb49db28f10c6de3a789091f1b1761f5491c76819"
+    },
+    "maps/tethys.jpg": {
+      "bytes": 172670,
+      "sha256": "279ce0927c4936fd4751d4e8d31813d81a6957e75d94c7d027758d6b947319b9"
+    },
+    "maps/titan.jpg": {
+      "bytes": 152221,
+      "sha256": "ffd5bc84dbffeafdc4b594fe5cd819e7f1f45a9909683cfe46ab2885c66f6854"
+    },
+    "maps/titania.jpg": {
+      "bytes": 43655,
+      "sha256": "5d21a94888db676b566b698f41c9674f2bfa49e9d55259a6ba6cb2f358ef0761"
+    },
+    "maps/triton.jpg": {
+      "bytes": 29806,
+      "sha256": "8235121a97d0499d2d6266609862391b12d4b4e1e03c304dff050226a9f2e73d"
+    },
+    "maps/umbriel.jpg": {
+      "bytes": 26225,
+      "sha256": "23c521b02ce656b907bc2692009a5ba9b0a807dbe5deee64825978790168185e"
+    },
+    "maps/uranus.jpg": {
+      "bytes": 45265,
+      "sha256": "d9f62ead76c2f51bbf854fbadd4ac2105b6ad6232d320cdc89994f20c604937d"
+    },
+    "maps/venus.jpg": {
+      "bytes": 182291,
+      "sha256": "27b3990756bcbea4de4e817203348eeebd8cc22f2061abfeb9c26dd4fadb1349"
+    },
+    "maps/venus_surface.jpg": {
+      "bytes": 454802,
+      "sha256": "98d9b5f7a7f0b2310090beabd5a856269522b778601f486165f65215e3f2beac"
+    },
+    "missions.json": {
+      "bytes": 3444917,
+      "sha256": "a92b204023b2084a10430e648bb19ad26ae9162a619a7415b129fd1008490313"
+    },
+    "navigation.js": {
+      "bytes": 2309,
+      "sha256": "e7b3dd31a4f51cfb3fed439d120c2b529f96ecd33a1882839959d84e6e1a66bd"
+    },
+    "orbit.js": {
+      "bytes": 830,
+      "sha256": "aa13ace0761e0ccaac81b84f8c094765916cc56788de31a05b406d0770a41a3e"
+    },
+    "pages.js": {
+      "bytes": 8515,
+      "sha256": "0dfaffbae6f0d2c67361b6ef13a46d94c11408f84d15234080e46c75008abefb"
+    },
+    "perf.js": {
+      "bytes": 4704,
+      "sha256": "b38b5bdc7b2c84537743b301a46aaadf051c5a5cbf751e73038606d9a00b0c9a"
+    },
+    "physics.js": {
+      "bytes": 5580,
+      "sha256": "a5bdae4241d2cff1d65acc285dc03448caeed4ebf460227329ea9f1af3498bcf"
+    },
+    "planetary.js": {
+      "bytes": 4769,
+      "sha256": "8282b601d761be7c374d85da9023128b9524bea1349175d2c83f9564959c78e7"
+    },
+    "relief.js": {
+      "bytes": 2007,
+      "sha256": "7a3f034f70620de3a0bf9babe0b1f289c502d2ede4122f3001c14daead26d596"
+    },
+    "relief/index.json": {
+      "bytes": 10803,
+      "sha256": "19c0236faeac80b153044c68b21488b24593852a904777456383650b0d2d8533"
+    },
+    "relief/mars-0.bin": {
+      "bytes": 477297,
+      "sha256": "0552af57c406d9d827cf3b20611614caf96bcfcfb495d01cf10845e12ce82b34"
+    },
+    "relief/mars-1.bin": {
+      "bytes": 478084,
+      "sha256": "22a7b71c952d16c2204389a8366d9228d24f58e0885c5032d586706bcc8f6cde"
+    },
+    "relief/mars-10.bin": {
+      "bytes": 638548,
+      "sha256": "0e6e225bfce499eee5478f7d7d1c5bccfcfc201192709fdb390451f3e0f7e47b"
+    },
+    "relief/mars-11.bin": {
+      "bytes": 661762,
+      "sha256": "ad63383a0e033820171da0f4b7a8b8df5878002ae2603617a6b4516f6f4009fa"
+    },
+    "relief/mars-12.bin": {
+      "bytes": 705535,
+      "sha256": "4866d795c942f3b25e41cc6a5cc25876acbadd84a6910aa78b587f790f4c131c"
+    },
+    "relief/mars-13.bin": {
+      "bytes": 686878,
+      "sha256": "7ffc2d9a172ba982fa43f82f9811a83e35eb3434caf5a8c4c02ac2b39481e5be"
+    },
+    "relief/mars-14.bin": {
+      "bytes": 584357,
+      "sha256": "bdd518584b9076de1476cb08bfb38524a551909481475ae4d891da6a4ef1f204"
+    },
+    "relief/mars-15.bin": {
+      "bytes": 583854,
+      "sha256": "a3568ad32646713cf47ec65c9fd28057dbb77074017f75c70cbd9d8a135a014b"
+    },
+    "relief/mars-16.bin": {
+      "bytes": 692330,
+      "sha256": "c8170983c86c3fe40447c557d16ebe1f306193e0644f276f323dbb3b21e79a74"
+    },
+    "relief/mars-17.bin": {
+      "bytes": 645493,
+      "sha256": "5b1f40372fb76c9c5f2fdf013fa3a236fbb8fe86a9dffdac2636068cfa3ee122"
+    },
+    "relief/mars-18.bin": {
+      "bytes": 688210,
+      "sha256": "91464252b79caefdb5ca64e711a682f29b4c994868be0c078a278332a2e92287"
+    },
+    "relief/mars-19.bin": {
+      "bytes": 715432,
+      "sha256": "1ce9fdc9fc273822a3550caba23c9c93455b842f5ea3541d0609ea7c77bcdd43"
+    },
+    "relief/mars-2.bin": {
+      "bytes": 475822,
+      "sha256": "04ae6e0bc54f582e521cece2d805f38363bcf86fb0780250bcc613b9a6c3cee6"
+    },
+    "relief/mars-20.bin": {
+      "bytes": 693007,
+      "sha256": "12455721ae3d966a57511827df44a3224fc0310f8765450a4bec3612a078ca70"
+    },
+    "relief/mars-21.bin": {
+      "bytes": 714474,
+      "sha256": "a07f9f69df6b087985aa25fdcbd100611019ffbd0673d2896d9f81c6e5b134bc"
+    },
+    "relief/mars-22.bin": {
+      "bytes": 694280,
+      "sha256": "2135c2449eeab1b8bf97f4fad84733a3320bc2e68dee339523e7ddc23884e16c"
+    },
+    "relief/mars-23.bin": {
+      "bytes": 700711,
+      "sha256": "900800180e9e0d07173e35cc90643e643c17129ba238046ee22112e95dd608de"
+    },
+    "relief/mars-24.bin": {
+      "bytes": 558436,
+      "sha256": "71f74d2a6cbc79de2342ca65de459ed8db3e4b9202623da07cff858882c0d6e8"
+    },
+    "relief/mars-25.bin": {
+      "bytes": 551155,
+      "sha256": "76c8ce82ea8c0321aa161d5cf5774d6460af9239630233bd70d83be8f1145a8e"
+    },
+    "relief/mars-26.bin": {
+      "bytes": 601828,
+      "sha256": "339309eaa8b26dcd755b1a25647e7e23dc7b808c198f7856883346dc50e211a4"
+    },
+    "relief/mars-27.bin": {
+      "bytes": 589876,
+      "sha256": "ace8c98dacf19d234f6908c55ecc63d1eb55ea02f3c7abade617db45ba575255"
+    },
+    "relief/mars-28.bin": {
+      "bytes": 578986,
+      "sha256": "997755cd4a851bea3973b27e8e4a4dbbe00bfbf73258a653bfd2b19cae3417c9"
+    },
+    "relief/mars-29.bin": {
+      "bytes": 578927,
+      "sha256": "fe219700946005059ba4a255af011ba2196b74f900e0f7f4f09bbd9fb50eaf8d"
+    },
+    "relief/mars-3.bin": {
+      "bytes": 476461,
+      "sha256": "8f6c1c2e8db1a2cb5322bc0a767dac9af9afc9b7f6b756b28a1d5ec5d9ae8e24"
+    },
+    "relief/mars-30.bin": {
+      "bytes": 594111,
+      "sha256": "9989307cc8f3432f692bc5b2fef8c94d464401aceddaa96d348eaddade2fe3ce"
+    },
+    "relief/mars-31.bin": {
+      "bytes": 566206,
+      "sha256": "eb661163c2a41aa3e9549ecc57a9bd43d7e19314ba8fbdc195c51aa08244573c"
+    },
+    "relief/mars-4.bin": {
+      "bytes": 482503,
+      "sha256": "549bbd990fe060e04497a052d06c4450d0a2b7b0ea57be2e9490801c23b5b62b"
+    },
+    "relief/mars-5.bin": {
+      "bytes": 469376,
+      "sha256": "d6626affeaa4b830ae263ff243cc8a247b03af6d656d4e1fd51216d13aa2bb19"
+    },
+    "relief/mars-6.bin": {
+      "bytes": 452846,
+      "sha256": "df14620c061fbe564796a833debc381bdea5942a94753afdd47b08c1fde61e55"
+    },
+    "relief/mars-7.bin": {
+      "bytes": 474990,
+      "sha256": "a9576cccfa2268c2a6657c646d94b440a2208a6030000f600d9115dca9a5faf7"
+    },
+    "relief/mars-8.bin": {
+      "bytes": 569712,
+      "sha256": "526308b74966fd86344f1bafadc6ea336950ce7a863948ca71e76e35e540bdc4"
+    },
+    "relief/mars-9.bin": {
+      "bytes": 628174,
+      "sha256": "976209484481b567fddd044a90b968cd0771229b5d5cffcba484487365787e2a"
+    },
+    "relief/moon-0.bin": {
+      "bytes": 735207,
+      "sha256": "f05cc330be036f5d468739a5f39856100d473f6c47dae7617412f2d16600f449"
+    },
+    "relief/moon-1.bin": {
+      "bytes": 733436,
+      "sha256": "538de97d27f7c8eb62b30e3b54f98deba02a28434d0259ce27ceab930555f2da"
+    },
+    "relief/moon-10.bin": {
+      "bytes": 675705,
+      "sha256": "55f2ef0a24aa67f6b06e367407ddd741e6df86636249e99d7a9f5293e823713c"
+    },
+    "relief/moon-11.bin": {
+      "bytes": 626077,
+      "sha256": "5e3c1e84d34f4aca817e8d511c6c93f260689717e9fc9d5e123625ee37bdaefb"
+    },
+    "relief/moon-12.bin": {
+      "bytes": 704692,
+      "sha256": "e7a0455f7edc0e2be410904d0dbcef65c0f6ec00ef7a54fdf639efee19e3eb77"
+    },
+    "relief/moon-13.bin": {
+      "bytes": 781593,
+      "sha256": "3a2ebe7c02f2bc35db17a7fcc5a4bf809357f42108a024115a6a12a20a08e136"
+    },
+    "relief/moon-14.bin": {
+      "bytes": 815942,
+      "sha256": "eb256ed6f77525459ef5fbaa286a80d71e1071f55fe0e04f0603209f38598361"
+    },
+    "relief/moon-15.bin": {
+      "bytes": 824799,
+      "sha256": "d6be67b82a4b5017947fb2ca4a2920f4dc063bc4a3875a3eab933586c4eeeaf1"
+    },
+    "relief/moon-16.bin": {
+      "bytes": 819968,
+      "sha256": "c07dfd47104ebd845f67823a878ede8a6dd4d749bcb259e234794cf29f4c0738"
+    },
+    "relief/moon-17.bin": {
+      "bytes": 818766,
+      "sha256": "c1ec2d05a99b257390ffdaa81f5b9c6330208a5b9f6c12ebb455985044284390"
+    },
+    "relief/moon-18.bin": {
+      "bytes": 788270,
+      "sha256": "1959bfa65e0c2e641f004b82044b16264cd079a1bbd18f169692de0eb4b93f54"
+    },
+    "relief/moon-19.bin": {
+      "bytes": 719367,
+      "sha256": "9a59f739c53361c2b6af7ed2f261c4cded0e73218ca22605082fe5409a265e33"
+    },
+    "relief/moon-2.bin": {
+      "bytes": 693720,
+      "sha256": "c9a98faedea330526024903fe9aa0c0485cb9f6135fb5c14f0474c2608f1262f"
+    },
+    "relief/moon-20.bin": {
+      "bytes": 798512,
+      "sha256": "606a3c52d02c7fd591ada06e792dc54231e01eb76485e47c466e629dc50c1d61"
+    },
+    "relief/moon-21.bin": {
+      "bytes": 792160,
+      "sha256": "6ada4c4cf7e750fc3d290788d20bd953d58abc0968577f40feeddee7c24fcd09"
+    },
+    "relief/moon-22.bin": {
+      "bytes": 816823,
+      "sha256": "2e5a2222b10e24922642a90fd153d7eccf6d94283d148ec14b50889a97a92e5c"
+    },
+    "relief/moon-23.bin": {
+      "bytes": 821556,
+      "sha256": "52695df5ea34cbd1eddadd6dc7e61b621be58ff6f8615ba430d3232224ff04a3"
+    },
+    "relief/moon-24.bin": {
+      "bytes": 713462,
+      "sha256": "2dff3529f61c54e2fd641b29dcc6af9eb46435ed5276366f9ddce5d4fa365214"
+    },
+    "relief/moon-25.bin": {
+      "bytes": 728756,
+      "sha256": "740af43adbc4b2c1c9b0883f5378c84da9443f7e5daacc70581c60c1b08e4382"
+    },
+    "relief/moon-26.bin": {
+      "bytes": 719173,
+      "sha256": "a0b40d8423fae0917d2b45d351853fa776b6f2b13ffcc19aaaf71dce2cb08881"
+    },
+    "relief/moon-27.bin": {
+      "bytes": 716702,
+      "sha256": "b558b414479251b0aeaa168150b0b6e91f4cf87443977966381bae6a974a80cd"
+    },
+    "relief/moon-28.bin": {
+      "bytes": 722138,
+      "sha256": "3913c46bba6f6658ae14afcb71ff4d89e81d1306fc4ad275201e5bd24ada0311"
+    },
+    "relief/moon-29.bin": {
+      "bytes": 721599,
+      "sha256": "2ae2c06b7f135b2fbcb5f1b1ee6da8fd57d58a62cb826778d10f3acd14260464"
+    },
+    "relief/moon-3.bin": {
+      "bytes": 660231,
+      "sha256": "c16b689b35ba938b977a63096ee7510d82b1d20460dc95f074ede7cc7e330c44"
+    },
+    "relief/moon-30.bin": {
+      "bytes": 711702,
+      "sha256": "9322c7f95737a195078f453bcea5f3b63545e3360c4ccc01e350793a065fc446"
+    },
+    "relief/moon-31.bin": {
+      "bytes": 709157,
+      "sha256": "0ae2b9381bc06a297f35377b89dcb7ec00791a4198403b5c1be2710ca4e163d9"
+    },
+    "relief/moon-4.bin": {
+      "bytes": 666621,
+      "sha256": "d93553135bf54432eb800901b89d7868c513f980254a964826feb3006772577f"
+    },
+    "relief/moon-5.bin": {
+      "bytes": 723068,
+      "sha256": "82978eec5d95226f7c40d5b5b6aa91bc184d5bd6f642705b04add8e1679bbe1a"
+    },
+    "relief/moon-6.bin": {
+      "bytes": 738619,
+      "sha256": "dc097c7d729c3f79724d8c19c653a6cc08dc985a9194b08a1b273c700c144fee"
+    },
+    "relief/moon-7.bin": {
+      "bytes": 739391,
+      "sha256": "53e3e461aaa98ebe1fea5485f4c25fb5fba31e07e557d9a57d71ffb3138b25ea"
+    },
+    "relief/moon-8.bin": {
+      "bytes": 826319,
+      "sha256": "3433d0dc1f4f1c0418dec357a191a1935d30dcd00e6795b2f4c54c5dbc1d550b"
+    },
+    "relief/moon-9.bin": {
+      "bytes": 823033,
+      "sha256": "3b941d6a549c0488cf8069372cb670bf0e77c084018f5fbd1e70db283587fa25"
+    },
+    "render.js": {
+      "bytes": 13892,
+      "sha256": "14445106e0c9f39188b1c5bff95aa03440ce6157e5867193d84756d9354d3732"
+    },
+    "satellite.js": {
+      "bytes": 5633,
+      "sha256": "5a9627ab9d2b4570055a991bdd84657f2512661bbb04f3954a94b731b8898fc0"
+    },
+    "sbdb.json": {
+      "bytes": 5556,
+      "sha256": "f04c8aa6298c8e5f7b7eb326602f52bc6b498b58ff473ae704c9b3c7f60bd81a"
+    },
+    "scene.js": {
+      "bytes": 12455,
+      "sha256": "f0f6368d13544c4de63dfdd552bc622b46dbefc847a3b6d46d39e555a1233c3b"
+    },
+    "science.js": {
+      "bytes": 8334,
+      "sha256": "bd664d9267ea1e6c4ee8aa7b86f673211cda832af68293768bc00e749dbf999c"
+    },
+    "shaders.js": {
+      "bytes": 7166,
+      "sha256": "f6f1e08d079db67254753290ca8aab4966c48a9c688da1fd34707af285ea4051"
+    },
+    "stars.json": {
+      "bytes": 151262,
+      "sha256": "9583dbf67727ccefbdfc84b477f188fab309740f0e0e7732e62ec150f11120ca"
+    },
+    "style.css": {
+      "bytes": 15535,
+      "sha256": "cb3072f46491d4eeba61d12e7665ba3de6b12e3780594682d13b63fe5a78a72b"
+    },
+    "survey.js": {
+      "bytes": 9596,
+      "sha256": "2ce972578af725308c3f36326806811db8b232ac639577efec8520237ec592a8"
+    },
+    "terrain-worker.js": {
+      "bytes": 272,
+      "sha256": "8b9182045c14317ce1f8864809caf509bf7cc95abee7d8cd3ccceb561ab2a860"
+    },
+    "terrain.js": {
+      "bytes": 4293,
+      "sha256": "bb9fff164a00940a36d5b1caca627a35bddab23bfb868ce199c61ca590189a5d"
+    },
+    "ui.js": {
+      "bytes": 5730,
+      "sha256": "8ce7f3f6aa912e18a6c931e126f9d92dd3642ef643f37f6d47a4b70d896e2790"
+    },
+    "worker.js": {
+      "bytes": 793,
+      "sha256": "134e75ce3de7af9c4a904e89f6c3abff542dddb53232cc959f15b5301ba96241"
+    }
+  }
+}
