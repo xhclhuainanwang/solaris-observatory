@@ -1,0 +1,181 @@
+{
+  "missionsSha256": "a92b204023b2084a10430e648bb19ad26ae9162a619a7415b129fd1008490313",
+  "metrics": {
+    "voyager1": {
+      "target": "Target body name: Voyager 1 (spacecraft) (-31)    {source: Voyager_1_ST+refit2022_m}",
+      "apiVersion": "1.2",
+      "revision": "Aug 19, 2022",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-31&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271977-09-06%27&STOP_TIME=%272026-12-12%27&STEP_SIZE=%2715+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "442b42486b872b8ae3bdcdf323452080b3138c7e037590bcd85d3d73e96d3dab",
+      "count": 1200,
+      "firstTDB": 2443392.5,
+      "lastTDB": 2461377.5,
+      "maxPositionRoundingKm": 0.0008191063123872206,
+      "maxVelocityRoundingKmS": 8.426926427705463e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.8355636116442168,
+        "maxKm": 2163135.9039832815
+      }
+    },
+    "voyager2": {
+      "target": "Target body name: Voyager 2 (spacecraft) (-32)    {source: Voyager_2_ST+refit2022_m}",
+      "apiVersion": "1.2",
+      "revision": "Aug 19, 2022",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-32&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271977-08-21%27&STOP_TIME=%272026-12-12%27&STEP_SIZE=%275+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "675d85e76697bf19496588ee307f930f21bd749dcca870ebf005df2c08f2741e",
+      "count": 3603,
+      "firstTDB": 2443376.5,
+      "lastTDB": 2461386.5,
+      "maxPositionRoundingKm": 0.0008213804832471146,
+      "maxVelocityRoundingKmS": 8.27968552797921e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.013839663619252969,
+        "maxKm": 1085903.8077751454
+      }
+    },
+    "cassini": {
+      "target": "Target body name: Cassini (spacecraft) (-82)      {source: cassini_merge}",
+      "apiVersion": "1.2",
+      "revision": "Sep 28, 2018",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-82&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271997-10-16%27&STOP_TIME=%272017-09-15+10%3A00%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "ca38d5708218541717c0ab55dd7e923e0fa59cab4de7c1e4175766bb4ad39cf6",
+      "count": 14549,
+      "firstTDB": 2450737.5,
+      "lastTDB": 2458011.5,
+      "maxPositionRoundingKm": 0.0008424983927625764,
+      "maxVelocityRoundingKmS": 8.369521095722598e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 5.069037489672731,
+        "maxKm": 344736.7964318939
+      }
+    },
+    "juno": {
+      "target": "Target body name: Juno (spacecraft) (-61)         {source: Juno_merged}",
+      "apiVersion": "1.2",
+      "revision": "Dec 08, 2026",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-61&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272011-08-06%27&STOP_TIME=%272025-05-01%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "e0b907bfa3be0f60331caf638e925fffbe4102d4e9c051dcc6b2d8fe45eb2115",
+      "count": 10035,
+      "firstTDB": 2455779.5,
+      "lastTDB": 2460796.5,
+      "maxPositionRoundingKm": 0.0008521713970155246,
+      "maxVelocityRoundingKmS": 8.528332842609889e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.36923807327837915,
+        "maxKm": 570805.3779122469
+      }
+    },
+    "newhorizons": {
+      "target": "Target body name: New Horizons (spacecraft) (-98) {source: NH_merged}",
+      "apiVersion": "1.2",
+      "revision": "Sep 01, 2026",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-98&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272006-01-20%27&STOP_TIME=%272025-01-01%27&STEP_SIZE=%275+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "b4e3eae6eb394bea892fc2c18c42db3aaf67e941cbc85e49620b26d1626f40cf",
+      "count": 1385,
+      "firstTDB": 2453755.5,
+      "lastTDB": 2460675.5,
+      "maxPositionRoundingKm": 0.0008426532606169274,
+      "maxVelocityRoundingKmS": 8.190546820547065e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.022781802550007595,
+        "maxKm": 311708.3490393732
+      }
+    },
+    "parker": {
+      "target": "Target body name: Parker Solar Probe (spacecraft) (-96) {source: psp_merged}",
+      "apiVersion": "1.2",
+      "revision": "Dec 11, 2026",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-96&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272018-08-13%27&STOP_TIME=%272025-06-20%27&STEP_SIZE=%2712+h%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "7723a914e1f9077faae7239db38d95d6824256c999ddf7875f14658d79a5ae39",
+      "count": 5007,
+      "firstTDB": 2458343.5,
+      "lastTDB": 2460846.5,
+      "maxPositionRoundingKm": 0.0008461006803027022,
+      "maxVelocityRoundingKmS": 8.107428928779646e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 1.0597573983304989,
+        "maxKm": 330327.0562963593
+      }
+    },
+    "pioneer10": {
+      "target": "Target body name: Pioneer 10 (spacecraft) (-23)   {source: pioneer_10_merged}",
+      "apiVersion": "1.2",
+      "revision": "Jul 27, 2005",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-23&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271972-03-04%27&STOP_TIME=%272003-01-24%27&STEP_SIZE=%2710+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "6ffed4ad5d812b5708b28c05f21df9ad2d229257539213fca2c6dcf554fab821",
+      "count": 1129,
+      "firstTDB": 2441380.5,
+      "lastTDB": 2452660.5,
+      "maxPositionRoundingKm": 0.0008100959609635636,
+      "maxVelocityRoundingKmS": 8.335977425426472e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.1891873139647094,
+        "maxKm": 7021791.716239134
+      }
+    },
+    "pioneer11": {
+      "target": "Target body name: Pioneer 11 (spacecraft) (-24)   {source: pioneer_11_merged}",
+      "apiVersion": "1.2",
+      "revision": "Jun 15, 2007",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-24&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%271973-04-07%27&STOP_TIME=%271995-09-30%27&STEP_SIZE=%277+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "dd542cb3771e2f293d24c423ce9befa9bd9d7b9c6f7ba47edd2c573ce3ad5119",
+      "count": 1174,
+      "firstTDB": 2441779.5,
+      "lastTDB": 2449990.5,
+      "maxPositionRoundingKm": 0.0007987013170073287,
+      "maxVelocityRoundingKmS": 8.028899813902782e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.0825116496694707,
+        "maxKm": 2495135.242162719
+      }
+    },
+    "webb": {
+      "target": "Target body name: James Webb Space Telescope (spacecraft) (-170) {source: JWST_merged}",
+      "apiVersion": "1.2",
+      "revision": "Dec 08, 2026",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-170&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272021-12-26%27&STOP_TIME=%272025-06-20%27&STEP_SIZE=%272+d%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "551445bfdd6825f2fd7d6ff4c2e6ed7a7b63ae358dd0a5680177ff42edadc21a",
+      "count": 637,
+      "firstTDB": 2459574.5,
+      "lastTDB": 2460846.5,
+      "maxPositionRoundingKm": 0.0008110070381033152,
+      "maxVelocityRoundingKmS": 7.894765216430224e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 8.987261672153286,
+        "maxKm": 15118.669569614807
+      }
+    },
+    "iss": {
+      "target": "Target body name: International Space Station (spacecraft) (-125544) {source: iss}",
+      "apiVersion": "1.2",
+      "revision": "Dec 12, 2026",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-125544&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272024-01-01%27&STOP_TIME=%272024-01-02%27&STEP_SIZE=%273+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "608f2b4f1dc8899d71b9fad0b3ab9bb80b62163a73e99c8b2a5d8d5cc0ce38ea",
+      "count": 481,
+      "firstTDB": 2460310.5,
+      "lastTDB": 2460311.5,
+      "maxPositionRoundingKm": 0.0008483656534985361,
+      "maxVelocityRoundingKmS": 8.112900505924544e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.4788245491657293,
+        "maxKm": 0.4849094832355277
+      }
+    },
+    "hubble": {
+      "target": "Target body name: Hubble Space Telescope (spacecraft) (-48) {source: hst}",
+      "apiVersion": "1.2",
+      "revision": "Dec 12, 2026",
+      "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=-48&EPHEM_TYPE=VECTORS&CENTER=500%4010&START_TIME=%272024-01-01%27&STOP_TIME=%272024-01-02%27&STEP_SIZE=%273+m%27&OUT_UNITS=KM-S&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_CORR=NONE&CSV_FORMAT=YES&VEC_TABLE=2&VEC_LABELS=NO&OBJ_DATA=YES",
+      "rawSHA256": "66177d38032003cff3eadcb82cf74eb16baa155bd20e2b9d11f87b73d89713f9",
+      "count": 481,
+      "firstTDB": 2460310.5,
+      "lastTDB": 2460311.5,
+      "maxPositionRoundingKm": 0.0008548785789901424,
+      "maxVelocityRoundingKmS": 7.682209098905955e-08,
+      "leaveOneOutHermite": {
+        "medianKm": 0.4464324003312798,
+        "maxKm": 0.4490470693979955
+      }
+    }
+  }
+}

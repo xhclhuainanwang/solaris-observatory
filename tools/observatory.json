@@ -1,0 +1,97 @@
+{
+  "sampleCount": 57135,
+  "holdoutCount": 28560,
+  "positionKm": 0.008081427405501872,
+  "velocityKmS": 0.0000030881769031499343,
+  "series": {
+    "jupiter": {
+      "withheld": 1440,
+      "maxPositionKm": 0.00011080019276228932,
+      "maxVelocityKmS": 1.5945801990615635e-8
+    },
+    "io": {
+      "withheld": 2880,
+      "maxPositionKm": 0.00116697508198993,
+      "maxVelocityKmS": 3.1843306928291503e-7
+    },
+    "europa": {
+      "withheld": 1440,
+      "maxPositionKm": 0.008081427405501872,
+      "maxVelocityKmS": 0.0000030881769031499343
+    },
+    "ganymede": {
+      "withheld": 960,
+      "maxPositionKm": 0.0016645983422667408,
+      "maxVelocityKmS": 1.690409308008395e-7
+    },
+    "callisto": {
+      "withheld": 720,
+      "maxPositionKm": 0.0009441858505846244,
+      "maxVelocityKmS": 3.475152356994632e-7
+    },
+    "amalthea": {
+      "withheld": 5760,
+      "maxPositionKm": 0.0023487418233211336,
+      "maxVelocityKmS": 0.0000012845315227753898
+    },
+    "saturn": {
+      "withheld": 1440,
+      "maxPositionKm": 0.000006365682023246211,
+      "maxVelocityKmS": 9.401324858856291e-10
+    },
+    "titan": {
+      "withheld": 720,
+      "maxPositionKm": 0.00011072953892334253,
+      "maxVelocityKmS": 4.5516600974984354e-9
+    },
+    "enceladus": {
+      "withheld": 2880,
+      "maxPositionKm": 0.000503542589352609,
+      "maxVelocityKmS": 1.215963446595234e-7
+    },
+    "mimas": {
+      "withheld": 4320,
+      "maxPositionKm": 0.006972346015381211,
+      "maxVelocityKmS": 0.0000030743895618495803
+    },
+    "tethys": {
+      "withheld": 2160,
+      "maxPositionKm": 0.0014399907632830968,
+      "maxVelocityKmS": 3.0666379962504116e-7
+    },
+    "dione": {
+      "withheld": 1440,
+      "maxPositionKm": 0.001091987307560491,
+      "maxVelocityKmS": 1.6995651320009073e-7
+    },
+    "rhea": {
+      "withheld": 960,
+      "maxPositionKm": 0.0010340149266246654,
+      "maxVelocityKmS": 1.0224112772721477e-7
+    },
+    "hyperion": {
+      "withheld": 720,
+      "maxPositionKm": 0.00013901612998441144,
+      "maxVelocityKmS": 7.568386850901516e-9
+    },
+    "iapetus": {
+      "withheld": 720,
+      "maxPositionKm": 0.00006729503491815662,
+      "maxVelocityKmS": 1.9890772358742767e-9
+    }
+  },
+  "tiles": 64,
+  "highDEM": {
+    "moon 0.675,23.47": -1.9210339999999988,
+    "moon -43.3,-11.36": -1.8052779999998865,
+    "mars 18.65,-133.8": 20.03783999999999,
+    "mars -13.9,-59.2": -2.599769999999929
+  },
+  "eclipses": {
+    "io": "2026-12-14T12:25:52.292Z",
+    "europa": "2026-12-13T13:38:51.168Z",
+    "amalthea": "2026-12-13T14:34:25.347Z",
+    "enceladus": "2026-12-14T08:00:55.312Z"
+  },
+  "auroraChangedChannels": 8141
+}

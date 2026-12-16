@@ -1,0 +1,57 @@
+{
+  "node": "v24.24.0",
+  "profiles": {
+    "moon": {
+      "startKm": -1.9379999999999988,
+      "minKm": -2.25,
+      "maxKm": -1.7025000000000006,
+      "samples": 201
+    },
+    "mars": {
+      "startKm": 19.785000000000036,
+      "minKm": -2.125,
+      "maxKm": 19.785000000000036,
+      "samples": 201
+    }
+  },
+  "medianMs": {
+    "moon480": 13.79,
+    "moon960": 43.245,
+    "mars480": 12.464,
+    "mars960": 48.09
+  },
+  "saturn": {
+    "fixed": {
+      "x": 423,
+      "y": 256,
+      "medianMs": 6.373
+    },
+    "adaptive": {
+      "x": 399,
+      "y": 242,
+      "medianMs": 5.867
+    },
+    "previous": {
+      "x": 423,
+      "y": 256,
+      "medianMs": 7.044
+    }
+  },
+  "earth": {
+    "fixed": {
+      "x": 382,
+      "y": 382,
+      "medianMs": 18.637
+    },
+    "adaptive": {
+      "x": 310,
+      "y": 310,
+      "medianMs": 12.585
+    },
+    "previous": {
+      "x": 382,
+      "y": 382,
+      "medianMs": 18.517
+    }
+  }
+}

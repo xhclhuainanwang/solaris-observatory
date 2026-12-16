@@ -1,0 +1,300 @@
+{
+  "moon": {
+    "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/ldem_16_uint.tif",
+    "sourceSHA256": "45a2b32d56e81ed30db07fead8abc842b249b6511219d9ca2c53f81bc2dc5d62",
+    "credit": "NASA SVS 4720 / Ernie Wright, LRO LOLA 2019",
+    "datum": "1737.4 km sphere",
+    "metresPerUnit": 0.5,
+    "resolution": [
+      5760,
+      2880
+    ],
+    "stepDeg": 0.0625,
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "conditions": "Credit source. No endorsement. Original DEM includes interpolated values.",
+    "format": "gzip, little endian int16 horizontal differences modulo 65536, 724 x 724, 2-cell halo. North up, east right from -180 deg. First value on each row absolute.",
+    "tiles": {
+      "moon-0.bin": {
+        "bytes": 735207,
+        "sha256": "f05cc330be036f5d468739a5f39856100d473f6c47dae7617412f2d16600f449"
+      },
+      "moon-1.bin": {
+        "bytes": 733436,
+        "sha256": "538de97d27f7c8eb62b30e3b54f98deba02a28434d0259ce27ceab930555f2da"
+      },
+      "moon-2.bin": {
+        "bytes": 693720,
+        "sha256": "c9a98faedea330526024903fe9aa0c0485cb9f6135fb5c14f0474c2608f1262f"
+      },
+      "moon-3.bin": {
+        "bytes": 660231,
+        "sha256": "c16b689b35ba938b977a63096ee7510d82b1d20460dc95f074ede7cc7e330c44"
+      },
+      "moon-4.bin": {
+        "bytes": 666621,
+        "sha256": "d93553135bf54432eb800901b89d7868c513f980254a964826feb3006772577f"
+      },
+      "moon-5.bin": {
+        "bytes": 723068,
+        "sha256": "82978eec5d95226f7c40d5b5b6aa91bc184d5bd6f642705b04add8e1679bbe1a"
+      },
+      "moon-6.bin": {
+        "bytes": 738619,
+        "sha256": "dc097c7d729c3f79724d8c19c653a6cc08dc985a9194b08a1b273c700c144fee"
+      },
+      "moon-7.bin": {
+        "bytes": 739391,
+        "sha256": "53e3e461aaa98ebe1fea5485f4c25fb5fba31e07e557d9a57d71ffb3138b25ea"
+      },
+      "moon-8.bin": {
+        "bytes": 826319,
+        "sha256": "3433d0dc1f4f1c0418dec357a191a1935d30dcd00e6795b2f4c54c5dbc1d550b"
+      },
+      "moon-9.bin": {
+        "bytes": 823033,
+        "sha256": "3b941d6a549c0488cf8069372cb670bf0e77c084018f5fbd1e70db283587fa25"
+      },
+      "moon-10.bin": {
+        "bytes": 675705,
+        "sha256": "55f2ef0a24aa67f6b06e367407ddd741e6df86636249e99d7a9f5293e823713c"
+      },
+      "moon-11.bin": {
+        "bytes": 626077,
+        "sha256": "5e3c1e84d34f4aca817e8d511c6c93f260689717e9fc9d5e123625ee37bdaefb"
+      },
+      "moon-12.bin": {
+        "bytes": 704692,
+        "sha256": "e7a0455f7edc0e2be410904d0dbcef65c0f6ec00ef7a54fdf639efee19e3eb77"
+      },
+      "moon-13.bin": {
+        "bytes": 781593,
+        "sha256": "3a2ebe7c02f2bc35db17a7fcc5a4bf809357f42108a024115a6a12a20a08e136"
+      },
+      "moon-14.bin": {
+        "bytes": 815942,
+        "sha256": "eb256ed6f77525459ef5fbaa286a80d71e1071f55fe0e04f0603209f38598361"
+      },
+      "moon-15.bin": {
+        "bytes": 824799,
+        "sha256": "d6be67b82a4b5017947fb2ca4a2920f4dc063bc4a3875a3eab933586c4eeeaf1"
+      },
+      "moon-16.bin": {
+        "bytes": 819968,
+        "sha256": "c07dfd47104ebd845f67823a878ede8a6dd4d749bcb259e234794cf29f4c0738"
+      },
+      "moon-17.bin": {
+        "bytes": 818766,
+        "sha256": "c1ec2d05a99b257390ffdaa81f5b9c6330208a5b9f6c12ebb455985044284390"
+      },
+      "moon-18.bin": {
+        "bytes": 788270,
+        "sha256": "1959bfa65e0c2e641f004b82044b16264cd079a1bbd18f169692de0eb4b93f54"
+      },
+      "moon-19.bin": {
+        "bytes": 719367,
+        "sha256": "9a59f739c53361c2b6af7ed2f261c4cded0e73218ca22605082fe5409a265e33"
+      },
+      "moon-20.bin": {
+        "bytes": 798512,
+        "sha256": "606a3c52d02c7fd591ada06e792dc54231e01eb76485e47c466e629dc50c1d61"
+      },
+      "moon-21.bin": {
+        "bytes": 792160,
+        "sha256": "6ada4c4cf7e750fc3d290788d20bd953d58abc0968577f40feeddee7c24fcd09"
+      },
+      "moon-22.bin": {
+        "bytes": 816823,
+        "sha256": "2e5a2222b10e24922642a90fd153d7eccf6d94283d148ec14b50889a97a92e5c"
+      },
+      "moon-23.bin": {
+        "bytes": 821556,
+        "sha256": "52695df5ea34cbd1eddadd6dc7e61b621be58ff6f8615ba430d3232224ff04a3"
+      },
+      "moon-24.bin": {
+        "bytes": 713462,
+        "sha256": "2dff3529f61c54e2fd641b29dcc6af9eb46435ed5276366f9ddce5d4fa365214"
+      },
+      "moon-25.bin": {
+        "bytes": 728756,
+        "sha256": "740af43adbc4b2c1c9b0883f5378c84da9443f7e5daacc70581c60c1b08e4382"
+      },
+      "moon-26.bin": {
+        "bytes": 719173,
+        "sha256": "a0b40d8423fae0917d2b45d351853fa776b6f2b13ffcc19aaaf71dce2cb08881"
+      },
+      "moon-27.bin": {
+        "bytes": 716702,
+        "sha256": "b558b414479251b0aeaa168150b0b6e91f4cf87443977966381bae6a974a80cd"
+      },
+      "moon-28.bin": {
+        "bytes": 722138,
+        "sha256": "3913c46bba6f6658ae14afcb71ff4d89e81d1306fc4ad275201e5bd24ada0311"
+      },
+      "moon-29.bin": {
+        "bytes": 721599,
+        "sha256": "2ae2c06b7f135b2fbcb5f1b1ee6da8fd57d58a62cb826778d10f3acd14260464"
+      },
+      "moon-30.bin": {
+        "bytes": 711702,
+        "sha256": "9322c7f95737a195078f453bcea5f3b63545e3360c4ccc01e350793a065fc446"
+      },
+      "moon-31.bin": {
+        "bytes": 709157,
+        "sha256": "0ae2b9381bc06a297f35377b89dcb7ec00791a4198403b5c1be2710ca4e163d9"
+      }
+    },
+    "samples": {
+      "0.675,23.47": -1.921033999999999,
+      "-43.3,-11.36": -1.8052779999998865
+    }
+  },
+  "mars": {
+    "url": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.img",
+    "sourceSHA256": "d18d9b9ab8c5516d02e157dd2cde0f1d0d160c21940e953ba22391269a545e7b",
+    "credit": "NASA PDS / MGS MOLA Team, MEGT90N000EB 2.0, 2003-04-03",
+    "datum": "GMM3 areoid",
+    "metresPerUnit": 1,
+    "resolution": [
+      5760,
+      2880
+    ],
+    "stepDeg": 0.0625,
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "conditions": "Credit source. No endorsement. Original DEM includes interpolated values.",
+    "format": "gzip, little endian int16 horizontal differences modulo 65536, 724 x 724, 2-cell halo. North up, east right from -180 deg. First value on each row absolute.",
+    "tiles": {
+      "mars-0.bin": {
+        "bytes": 477297,
+        "sha256": "0552af57c406d9d827cf3b20611614caf96bcfcfb495d01cf10845e12ce82b34"
+      },
+      "mars-1.bin": {
+        "bytes": 478084,
+        "sha256": "22a7b71c952d16c2204389a8366d9228d24f58e0885c5032d586706bcc8f6cde"
+      },
+      "mars-2.bin": {
+        "bytes": 475822,
+        "sha256": "04ae6e0bc54f582e521cece2d805f38363bcf86fb0780250bcc613b9a6c3cee6"
+      },
+      "mars-3.bin": {
+        "bytes": 476461,
+        "sha256": "8f6c1c2e8db1a2cb5322bc0a767dac9af9afc9b7f6b756b28a1d5ec5d9ae8e24"
+      },
+      "mars-4.bin": {
+        "bytes": 482503,
+        "sha256": "549bbd990fe060e04497a052d06c4450d0a2b7b0ea57be2e9490801c23b5b62b"
+      },
+      "mars-5.bin": {
+        "bytes": 469376,
+        "sha256": "d6626affeaa4b830ae263ff243cc8a247b03af6d656d4e1fd51216d13aa2bb19"
+      },
+      "mars-6.bin": {
+        "bytes": 452846,
+        "sha256": "df14620c061fbe564796a833debc381bdea5942a94753afdd47b08c1fde61e55"
+      },
+      "mars-7.bin": {
+        "bytes": 474990,
+        "sha256": "a9576cccfa2268c2a6657c646d94b440a2208a6030000f600d9115dca9a5faf7"
+      },
+      "mars-8.bin": {
+        "bytes": 569712,
+        "sha256": "526308b74966fd86344f1bafadc6ea336950ce7a863948ca71e76e35e540bdc4"
+      },
+      "mars-9.bin": {
+        "bytes": 628174,
+        "sha256": "976209484481b567fddd044a90b968cd0771229b5d5cffcba484487365787e2a"
+      },
+      "mars-10.bin": {
+        "bytes": 638548,
+        "sha256": "0e6e225bfce499eee5478f7d7d1c5bccfcfc201192709fdb390451f3e0f7e47b"
+      },
+      "mars-11.bin": {
+        "bytes": 661762,
+        "sha256": "ad63383a0e033820171da0f4b7a8b8df5878002ae2603617a6b4516f6f4009fa"
+      },
+      "mars-12.bin": {
+        "bytes": 705535,
+        "sha256": "4866d795c942f3b25e41cc6a5cc25876acbadd84a6910aa78b587f790f4c131c"
+      },
+      "mars-13.bin": {
+        "bytes": 686878,
+        "sha256": "7ffc2d9a172ba982fa43f82f9811a83e35eb3434caf5a8c4c02ac2b39481e5be"
+      },
+      "mars-14.bin": {
+        "bytes": 584357,
+        "sha256": "bdd518584b9076de1476cb08bfb38524a551909481475ae4d891da6a4ef1f204"
+      },
+      "mars-15.bin": {
+        "bytes": 583854,
+        "sha256": "a3568ad32646713cf47ec65c9fd28057dbb77074017f75c70cbd9d8a135a014b"
+      },
+      "mars-16.bin": {
+        "bytes": 692330,
+        "sha256": "c8170983c86c3fe40447c557d16ebe1f306193e0644f276f323dbb3b21e79a74"
+      },
+      "mars-17.bin": {
+        "bytes": 645493,
+        "sha256": "5b1f40372fb76c9c5f2fdf013fa3a236fbb8fe86a9dffdac2636068cfa3ee122"
+      },
+      "mars-18.bin": {
+        "bytes": 688210,
+        "sha256": "91464252b79caefdb5ca64e711a682f29b4c994868be0c078a278332a2e92287"
+      },
+      "mars-19.bin": {
+        "bytes": 715432,
+        "sha256": "1ce9fdc9fc273822a3550caba23c9c93455b842f5ea3541d0609ea7c77bcdd43"
+      },
+      "mars-20.bin": {
+        "bytes": 693007,
+        "sha256": "12455721ae3d966a57511827df44a3224fc0310f8765450a4bec3612a078ca70"
+      },
+      "mars-21.bin": {
+        "bytes": 714474,
+        "sha256": "a07f9f69df6b087985aa25fdcbd100611019ffbd0673d2896d9f81c6e5b134bc"
+      },
+      "mars-22.bin": {
+        "bytes": 694280,
+        "sha256": "2135c2449eeab1b8bf97f4fad84733a3320bc2e68dee339523e7ddc23884e16c"
+      },
+      "mars-23.bin": {
+        "bytes": 700711,
+        "sha256": "900800180e9e0d07173e35cc90643e643c17129ba238046ee22112e95dd608de"
+      },
+      "mars-24.bin": {
+        "bytes": 558436,
+        "sha256": "71f74d2a6cbc79de2342ca65de459ed8db3e4b9202623da07cff858882c0d6e8"
+      },
+      "mars-25.bin": {
+        "bytes": 551155,
+        "sha256": "76c8ce82ea8c0321aa161d5cf5774d6460af9239630233bd70d83be8f1145a8e"
+      },
+      "mars-26.bin": {
+        "bytes": 601828,
+        "sha256": "339309eaa8b26dcd755b1a25647e7e23dc7b808c198f7856883346dc50e211a4"
+      },
+      "mars-27.bin": {
+        "bytes": 589876,
+        "sha256": "ace8c98dacf19d234f6908c55ecc63d1eb55ea02f3c7abade617db45ba575255"
+      },
+      "mars-28.bin": {
+        "bytes": 578986,
+        "sha256": "997755cd4a851bea3973b27e8e4a4dbbe00bfbf73258a653bfd2b19cae3417c9"
+      },
+      "mars-29.bin": {
+        "bytes": 578927,
+        "sha256": "fe219700946005059ba4a255af011ba2196b74f900e0f7f4f09bbd9fb50eaf8d"
+      },
+      "mars-30.bin": {
+        "bytes": 594111,
+        "sha256": "9989307cc8f3432f692bc5b2fef8c94d464401aceddaa96d348eaddade2fe3ce"
+      },
+      "mars-31.bin": {
+        "bytes": 566206,
+        "sha256": "eb661163c2a41aa3e9549ecc57a9bd43d7e19314ba8fbdc195c51aa08244573c"
+      }
+    },
+    "samples": {
+      "18.65,-133.8": 20.03783999999999,
+      "-13.9,-59.2": -2.599769999999929
+    }
+  }
+}
